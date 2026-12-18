@@ -20,7 +20,7 @@
     },
     {
       "name": "task_document_approvals_url",
-      "value": "https://experience.adobe.com/#/@REPLACE_WITH_ORG_ID/so:REPLACE_WITH_SANDBOX/workfront/task/REPLACE_WITH_TASK_5_ID/documents?folderID=REPLACE_WITH_FOLDER_ID&rail=approvals",
+      "value": "https://experience.adobe.com/#/@ags489/so:ags489-06032401-TestDrive/workfront/task/6b24b8f2000d5cad9d02be9f6b124757/documents?locale=en-US&localeOriginal=en-GB&rail=approvals",
       "is_file": false,
       "artifact_id": null,
       "file_id": null,

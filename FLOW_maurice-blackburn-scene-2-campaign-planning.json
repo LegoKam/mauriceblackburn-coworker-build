@@ -20,7 +20,7 @@
     },
     {
       "name": "campaign_plan_url",
-      "value": "https://experience.adobe.com/#/@REPLACE_WITH_ORG_ID/so:REPLACE_WITH_SANDBOX/workfront/maestro/REPLACE_WITH_WORKSPACE_ID/Rt_REPLACE_WITH_RECORD_TYPE_ID/Rc_REPLACE_WITH_CAMPAIGN_PLAN_ID/record/details",
+      "value": "https://experience.adobe.com/#/@ags489/so:ags489-06032401-TestDrive/workfront/maestro/Ws6b24a0c85246cc32e66844eb/Rt6b24a0c85246cc32e66844ec/Rc6b24a2645246cc32e6689118/record/details",
       "is_file": false,
       "artifact_id": null,
       "file_id": null,
@@ -30,7 +30,7 @@
     },
     {
       "name": "workfront_project_url",
-      "value": "https://experience.adobe.com/#/@REPLACE_WITH_ORG_ID/so:REPLACE_WITH_SANDBOX/workfront/project/REPLACE_WITH_PROJECT_ID/overview",
+      "value": "https://experience.adobe.com/#/@ags489/so:ags489-06032401-TestDrive/workfront/project/6b24b8f2000d5c9cc0d4c431d02456b2/tasks",
       "is_file": false,
       "artifact_id": null,
       "file_id": null,

@@ -20,7 +20,7 @@
     },
     {
       "name": "publish_permitted_audiences_task_url",
-      "value": "https://experience.adobe.com/#/@REPLACE_WITH_ORG_ID/so:REPLACE_WITH_SANDBOX/workfront/task/REPLACE_WITH_TASK_1_ID",
+      "value": "https://experience.adobe.com/#/@ags489/so:ags489-06032401-TestDrive/workfront/task/6b24b8f2000d5ca89977eab74903f116",
       "is_file": false,
       "artifact_id": null,
       "file_id": null,
@@ -30,7 +30,7 @@
     },
     {
       "name": "messaging_framework_task_url",
-      "value": "https://experience.adobe.com/#/@REPLACE_WITH_ORG_ID/so:REPLACE_WITH_SANDBOX/workfront/task/REPLACE_WITH_TASK_2_ID",
+      "value": "https://experience.adobe.com/#/@ags489/so:ags489-06032401-TestDrive/workfront/task/6b24b8f2000d5cab1ab4a1ac32f3239e",
       "is_file": false,
       "artifact_id": null,
       "file_id": null,
@@ -40,7 +40,7 @@
     },
     {
       "name": "write_journey_copy_task_url",
-      "value": "https://experience.adobe.com/#/@REPLACE_WITH_ORG_ID/so:REPLACE_WITH_SANDBOX/workfront/task/REPLACE_WITH_TASK_3_ID",
+      "value": "https://experience.adobe.com/#/@ags489/so:ags489-06032401-TestDrive/workfront/task/6b24b8f2000d5cac27347247b4322ce6/updates",
       "is_file": false,
       "artifact_id": null,
       "file_id": null,
@@ -50,7 +50,7 @@
     },
     {
       "name": "design_creative_task_url",
-      "value": "https://experience.adobe.com/#/@REPLACE_WITH_ORG_ID/so:REPLACE_WITH_SANDBOX/workfront/task/REPLACE_WITH_TASK_4_ID",
+      "value": "https://experience.adobe.com/#/@ags489/so:ags489-06032401-TestDrive/workfront/task/6b24b8f2000d5cad9d02be9f6b124757",
       "is_file": false,
       "artifact_id": null,
       "file_id": null,
@@ -60,7 +60,7 @@
     },
     {
       "name": "resize_channel_assets_task_url",
-      "value": "https://experience.adobe.com/#/@REPLACE_WITH_ORG_ID/so:REPLACE_WITH_SANDBOX/workfront/task/REPLACE_WITH_TASK_5_ID",
+      "value": "https://experience.adobe.com/#/@ags489/so:ags489-06032401-TestDrive/workfront/task/6b24b8f2000d5cae05fbec1995642daf",
       "is_file": false,
       "artifact_id": null,
       "file_id": null,
@@ -70,7 +70,7 @@
     },
     {
       "name": "audience_experience_mapping_task_url",
-      "value": "https://experience.adobe.com/#/@REPLACE_WITH_ORG_ID/so:REPLACE_WITH_SANDBOX/workfront/task/REPLACE_WITH_TASK_6_ID",
+      "value": "https://experience.adobe.com/#/@ags489/so:ags489-06032401-TestDrive/workfront/task/6b24b8f2000d5cb1e8451ff1d8d9edfc",
       "is_file": false,
       "artifact_id": null,
       "file_id": null,
@@ -80,7 +80,7 @@
     },
     {
       "name": "send_assets_to_target_task_url",
-      "value": "https://experience.adobe.com/#/@REPLACE_WITH_ORG_ID/so:REPLACE_WITH_SANDBOX/workfront/task/REPLACE_WITH_TASK_7_ID",
+      "value": "https://experience.adobe.com/#/@ags489/so:ags489-06032401-TestDrive/workfront/task/6b24b8f2000d5cb2c561d1bab4fa8eb4",
       "is_file": false,
       "artifact_id": null,
       "file_id": null,
@@ -90,7 +90,7 @@
     },
     {
       "name": "web_personalisation_experiences_task_url",
-      "value": "https://experience.adobe.com/#/@REPLACE_WITH_ORG_ID/so:REPLACE_WITH_SANDBOX/workfront/task/REPLACE_WITH_TASK_8_ID",
+      "value": "https://experience.adobe.com/#/@ags489/so:ags489-06032401-TestDrive/workfront/task/6b24b8f2000d5cb3ed1cb9291bd2082a",
       "is_file": false,
       "artifact_id": null,
       "file_id": null,
@@ -100,7 +100,7 @@
     },
     {
       "name": "configure_target_activity_task_url",
-      "value": "https://experience.adobe.com/#/@REPLACE_WITH_ORG_ID/so:REPLACE_WITH_SANDBOX/workfront/task/REPLACE_WITH_TASK_9_ID",
+      "value": "https://experience.adobe.com/#/@ags489/so:ags489-06032401-TestDrive/workfront/task/6b24b8f2000d5cb4dfcf712c37e07ade",
       "is_file": false,
       "artifact_id": null,
       "file_id": null,
@@ -110,7 +110,7 @@
     },
     {
       "name": "activate_target_campaign_task_url",
-      "value": "https://experience.adobe.com/#/@REPLACE_WITH_ORG_ID/so:REPLACE_WITH_SANDBOX/workfront/task/REPLACE_WITH_TASK_10_ID",
+      "value": "https://experience.adobe.com/#/@ags489/so:ags489-06032401-TestDrive/workfront/task/6b24b8f2000d5cb7473a5cd1af93e01f",
       "is_file": false,
       "artifact_id": null,
       "file_id": null,
@@ -120,7 +120,7 @@
     },
     {
       "name": "content_fragment_editor_url",
-      "value": "https://experience.adobe.com/?repo=REPLACE_WITH_AEM_AUTHOR_HOST#/@REPLACE_WITH_ORG_ID/aem/cf/editor/editor/content%2Fdam%2Fmaurice-blackburn%2Fcontent%2Fenquiry-support-followup",
+      "value": "https://experience.adobe.com/?repo=author-p152232-e2390229.adobeaemcloud.com#/@ags489/aem/cf/admin/content/dam/maurice-blackburn",
       "is_file": false,
       "artifact_id": null,
       "file_id": null,

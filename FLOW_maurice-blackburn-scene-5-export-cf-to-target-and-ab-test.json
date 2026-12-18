@@ -20,7 +20,7 @@
     },
     {
       "name": "target_ab_activity_url",
-      "value": "https://experience.adobe.com/#/@REPLACE_WITH_ORG_ID/so:REPLACE_WITH_SANDBOX/target/activities/activity-details/ab_manual/REPLACE_WITH_ACTIVITY_ID/overview",
+      "value": "https://experience.adobe.com/?repo=author-p152232-e2390229.adobeaemcloud.com#/@ags489/target/activities/activity-details/ab_manual/692289/overview",
       "is_file": false,
       "artifact_id": null,
       "file_id": null,
@@ -30,7 +30,7 @@
     },
     {
       "name": "target_activity_overview_url",
-      "value": "https://experience.adobe.com/#/@REPLACE_WITH_ORG_ID/target/activities/activity-details/ab_manual/{activity_id}/overview",
+      "value": "https://experience.adobe.com/?repo=author-p152232-e2390229.adobeaemcloud.com#/@ags489/target/activities/activity-details/ab_manual/692289/overview",
       "is_file": false,
       "artifact_id": null,
       "file_id": null,
@@ -110,7 +110,7 @@
     },
     {
       "name": "ab_test_page_url",
-      "value": "https://main--maurice-blackburn--karadhakadobe.aem.live/",
+      "value": "https://main--maurice-blackburn--kradhakrish.aem.live/",
       "is_file": false,
       "artifact_id": null,
       "file_id": null,

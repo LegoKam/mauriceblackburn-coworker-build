@@ -1,0 +1,184 @@
+{
+  "ao_demo_type": "flow",
+  "version": 1,
+  "name": "Maurice Blackburn – Scene 2: Campaign Planning",
+  "account_name": "Maurice Blackburn",
+  "industry": "Legal Services",
+  "domain": "Personal Injury & Compensation, Class Actions, Work & Road Injuries",
+  "description": "Turns the enquiry analysis into a governed campaign plan: a Workfront Planning record aligned to the strategic priority “Improve Enquiry Completion & Consultation Attendance”, linked to a project built from the Maurice Blackburn Marketing Campaign template.",
+  "mode": "flexible",
+  "variables": [
+    {
+      "name": "account_name",
+      "value": "",
+      "is_file": false,
+      "artifact_id": null,
+      "file_id": null,
+      "blob_path": null,
+      "content_type": null,
+      "size_bytes": null
+    },
+    {
+      "name": "campaign_plan_url",
+      "value": "https://experience.adobe.com/#/@REPLACE_WITH_ORG_ID/so:REPLACE_WITH_SANDBOX/workfront/maestro/REPLACE_WITH_WORKSPACE_ID/Rt_REPLACE_WITH_RECORD_TYPE_ID/Rc_REPLACE_WITH_CAMPAIGN_PLAN_ID/record/details",
+      "is_file": false,
+      "artifact_id": null,
+      "file_id": null,
+      "blob_path": null,
+      "content_type": null,
+      "size_bytes": null
+    },
+    {
+      "name": "workfront_project_url",
+      "value": "https://experience.adobe.com/#/@REPLACE_WITH_ORG_ID/so:REPLACE_WITH_SANDBOX/workfront/project/REPLACE_WITH_PROJECT_ID/overview",
+      "is_file": false,
+      "artifact_id": null,
+      "file_id": null,
+      "blob_path": null,
+      "content_type": null,
+      "size_bytes": null
+    }
+  ],
+  "steps": [
+    {
+      "title": "",
+      "prompt": "yes please. create the campaign plan in our \"Maurice Blackburn Marketing Planning 2026\" workfront planning workspace, and a workfront project from the \"Maurice Blackburn Marketing Campaign\" project template, linked together and aligned to our strategic priorities",
+      "talking_points": [
+        "Ties the pilot to a strategic priority and KPI objective before anything is created",
+        "Carries the audience, channels, targets and guardrails across from the data analysis"
+      ],
+      "hardcoded_response": "I've found the **Maurice Blackburn Marketing Planning 2026** workspace and the **Maurice Blackburn Marketing Campaign** project template. Here's what I plan to create before I write anything to your Workfront instance.\n\n**Strategic alignment**\nOf the five strategic priorities in the workspace (Increase Discoverability, Acquire Qualified Enquiries, Improve Enquiry Completion & Consultation Attendance, Deliver Accessible & Empathetic Experiences, and Optimise with Governed Data), **Improve Enquiry Completion & Consultation Attendance** is the closest fit, because its charter explicitly covers enquiry journeys and first response. The KPI objective that rolls up to it, **Lift enquiry conversion from 2% to 3%**, is the one this campaign should move. That matches the analysis: enquirers answered within an hour are still engaged at 72% after 7 days, against 31% when the first response takes over 24 hours.\n\n**What I'll create**\n1. A **Campaign Plan** record in Maurice Blackburn Marketing Planning 2026, linked to that priority and KPI objective.\n2. A Workfront **project from the Maurice Blackburn Marketing Campaign template**, linked back to the campaign plan.\n\nI've carried across what we already worked out: the audience (incomplete enquiries where follow-up permission was given, starting with Workplace injury, Road accident and Class action registrations), the channels (website, email, personalisation and contact centre intake), and the targets (a 7,200-person permitted follow-up audience, about 12,000 additional enquiries and 2,400 additional accepted matters a year, all hypothetical).\n\nTwo choices are yours:\n- **Campaign name:** *Here When You're Ready: Enquiry Support 2027*, which matches existing naming in the workspace, or *Enquiry Completion & Support Pilot 2027*, which is plainer.\n- **Campaign window:** *H1 pilot, 1 Feb – 30 Jun 2027*, or *full year, 1 Feb – 31 Dec 2027*.",
+      "reasoning_steps": [
+        {
+          "type": "thinking",
+          "content": "Interpreting the request for the account.",
+          "tool_name": "",
+          "arguments": {},
+          "result": ""
+        },
+        {
+          "type": "tool",
+          "content": "",
+          "tool_name": "skill",
+          "arguments": {
+            "skill_name": "Workfront Planning"
+          },
+          "result": "Loaded guidance for creating campaign plan records, linking them to Workfront projects, and mapping strategic priorities and KPI objectives."
+        },
+        {
+          "type": "tool",
+          "content": "",
+          "tool_name": "mcp__workfront__search_planning_workspaces",
+          "arguments": {
+            "query": "Maurice Blackburn Marketing Planning 2026",
+            "__tool_context": {
+              "status_update": "Finding Maurice Blackburn Marketing Planning 2026 workspace"
+            }
+          },
+          "result": "Found workspace 'Maurice Blackburn Marketing Planning 2026' with record types Campaign Plan, Strategic Priority and KPI Objective. 5 strategic priorities returned."
+        },
+        {
+          "type": "tool",
+          "content": "",
+          "tool_name": "mcp__workfront__search_project_templates",
+          "arguments": {
+            "name": "Maurice Blackburn Marketing Campaign",
+            "__tool_context": {
+              "status_update": "Locating Maurice Blackburn Marketing Campaign project template"
+            }
+          },
+          "result": "Found template 'Maurice Blackburn Marketing Campaign' with 4 phases and 27 tasks. Best-fit priority is Improve Enquiry Completion & Consultation Attendance, with KPI objective Lift enquiry conversion from 2% to 3%."
+        },
+        {
+          "type": "thinking",
+          "content": "Synthesizing the findings into a response.",
+          "tool_name": "",
+          "arguments": {},
+          "result": ""
+        }
+      ],
+      "hardcoded_artifacts": []
+    },
+    {
+      "title": "",
+      "prompt": "go with the plainer name and the H1 pilot",
+      "talking_points": [
+        "Creates the campaign plan and project together, linked in both directions",
+        "Reports against the same priority as the rest of the marketing plan"
+      ],
+      "hardcoded_response": "Done. Both objects are created, linked and populated in the **Maurice Blackburn Marketing Planning 2026** workspace.\n\n## Campaign Plan: \"Enquiry Completion & Support Pilot 2027\"\n\n| Field | Value |\n|---|---|\n| Status | Planned |\n| Dates | 1 Feb – 30 Jun 2027 (H1 pilot) |\n| Strategic Priority | **Improve Enquiry Completion & Consultation Attendance** |\n| KPI Objective | **Lift enquiry conversion from 2% to 3%** |\n| Owner | Kam Radhakrishnan |\n| Campaign Type | Enquiry Completion & Nurture |\n| Channel Mix / Channel | Website, Email Marketing, Personalisation, Contact Centre / Intake Callback |\n| Channel Priority | High |\n| Creative Requirements | Campaign Concept, Email Assets, Landing Page, Journey Design, Copywriting |\n| Business Unit | Marketing & Digital Experience |\n| Format | Pilot, Conversion |\n| Audience Segment | Prospective Clients, Injury & Compensation Enquirers, Class Action Registrants |\n| Project | Linked (see below) |\n\n[Open Campaign Plan]({{campaign_plan_url}})\n\n## Workfront Project: \"Enquiry Completion & Support Pilot 2027\"\n\nCreated from the **Maurice Blackburn Marketing Campaign** template with its task structure attached, status Planning, planned start 1 Feb 2027, and linked back to the campaign plan.\n\n[Open Project]({{workfront_project_url}})\n\n**How this connects to the analysis**\n- **Audience:** the three priority journeys (Workplace injury, Road accident and Class action registrations) are described in the plan. The workspace's audience values are broader, so I selected Prospective Clients, Injury & Compensation Enquirers and Class Action Registrants, which cover the incomplete enquiries we targeted.\n- **Targets:** the plan description holds the 7,200 permitted follow-up audience, about 12,000 additional enquiries and 2,400 additional accepted matters a year (hypothetical, not a forecast), plus the 10% randomised holdout for measuring real uplift.\n- **Guardrails:** the plan records that follow-up happens only with permission and where applicable law allows, that urgent or complex matters are routed to qualified staff, and that no sensitive legal or health data goes to advertising platforms or unapproved AI services.\n- **Alignment:** the campaign rolls up to Improve Enquiry Completion & Consultation Attendance, so its results will report against the same priority as the rest of your marketing plan.",
+      "reasoning_steps": [
+        {
+          "type": "thinking",
+          "content": "Interpreting the request for the account.",
+          "tool_name": "",
+          "arguments": {},
+          "result": ""
+        },
+        {
+          "type": "tool",
+          "content": "",
+          "tool_name": "mcp__workfront__create_planning_record",
+          "arguments": {
+            "workspace": "Maurice Blackburn Marketing Planning 2026",
+            "record_type": "Campaign Plan",
+            "fields": {
+              "name": "Enquiry Completion & Support Pilot 2027",
+              "status": "Planned",
+              "start_date": "2027-02-01",
+              "end_date": "2027-06-30",
+              "strategic_priority": "Improve Enquiry Completion & Consultation Attendance",
+              "kpi_objective": "Lift enquiry conversion from 2% to 3%",
+              "owner": "Kam Radhakrishnan",
+              "campaign_type": "Enquiry Completion & Nurture",
+              "channel_priority": "High"
+            },
+            "__tool_context": {
+              "status_update": "Creating campaign plan record"
+            }
+          },
+          "result": "Campaign Plan 'Enquiry Completion & Support Pilot 2027' created for the account with priority and KPI objective linked."
+        },
+        {
+          "type": "tool",
+          "content": "",
+          "tool_name": "mcp__workfront__create_project_from_template",
+          "arguments": {
+            "template_name": "Maurice Blackburn Marketing Campaign",
+            "project_name": "Enquiry Completion & Support Pilot 2027",
+            "planned_start_date": "2027-02-01",
+            "planned_completion_date": "2027-06-30",
+            "owner": "Kam Radhakrishnan",
+            "__tool_context": {
+              "status_update": "Creating project from Maurice Blackburn template"
+            }
+          },
+          "result": "Project created from the Maurice Blackburn Marketing Campaign template with 4 phases and 27 tasks scheduled across the 1 Feb – 30 Jun 2027 H1 pilot."
+        },
+        {
+          "type": "tool",
+          "content": "",
+          "tool_name": "mcp__workfront__link_planning_record_to_project",
+          "arguments": {
+            "record_name": "Enquiry Completion & Support Pilot 2027",
+            "project_name": "Enquiry Completion & Support Pilot 2027",
+            "__tool_context": {
+              "status_update": "Linking campaign plan to Workfront project"
+            }
+          },
+          "result": "Campaign plan and Workfront project linked. Verified bidirectional reference and populated fields."
+        },
+        {
+          "type": "thinking",
+          "content": "Synthesizing the findings into a response.",
+          "tool_name": "",
+          "arguments": {},
+          "result": ""
+        }
+      ],
+      "hardcoded_artifacts": []
+    }
+  ],
+  "visualizations": [],
+  "next_visualization_id": 1
+}

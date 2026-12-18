@@ -1,0 +1,369 @@
+{
+  "ao_demo_type": "flow",
+  "version": 1,
+  "name": "Maurice Blackburn – Scene 5: Export CF to Target and A/B Test",
+  "account_name": "Maurice Blackburn",
+  "industry": "Legal Services",
+  "domain": "Personal Injury & Compensation, Class Actions, Work & Road Injuries",
+  "description": "Takes the Enquiry Support Follow-Up content fragment (content fragment ID REPLACE_WITH_CONTENT_FRAGMENT_ID, read via edge-delivery-services-dev) and exports its default and journey variations to Adobe Target as HTML offers, then builds a draft A/B activity on the Maurice Blackburn site.",
+  "mode": "hardcoded",
+  "variables": [
+    {
+      "name": "account_name",
+      "value": "",
+      "is_file": false,
+      "artifact_id": null,
+      "file_id": null,
+      "blob_path": null,
+      "content_type": null,
+      "size_bytes": null
+    },
+    {
+      "name": "target_ab_activity_url",
+      "value": "https://experience.adobe.com/#/@REPLACE_WITH_ORG_ID/so:REPLACE_WITH_SANDBOX/target/activities/activity-details/ab_manual/REPLACE_WITH_ACTIVITY_ID/overview",
+      "is_file": false,
+      "artifact_id": null,
+      "file_id": null,
+      "blob_path": null,
+      "content_type": null,
+      "size_bytes": null
+    },
+    {
+      "name": "target_activity_overview_url",
+      "value": "https://experience.adobe.com/#/@REPLACE_WITH_ORG_ID/target/activities/activity-details/ab_manual/{activity_id}/overview",
+      "is_file": false,
+      "artifact_id": null,
+      "file_id": null,
+      "blob_path": null,
+      "content_type": null,
+      "size_bytes": null
+    },
+    {
+      "name": "work_injury_page_url",
+      "value": "https://www.mauriceblackburn.com.au/injury-illness/work-injury/",
+      "is_file": false,
+      "artifact_id": null,
+      "file_id": null,
+      "blob_path": null,
+      "content_type": null,
+      "size_bytes": null
+    },
+    {
+      "name": "road_injury_page_url",
+      "value": "https://www.mauriceblackburn.com.au/injury-illness/road-injury/",
+      "is_file": false,
+      "artifact_id": null,
+      "file_id": null,
+      "blob_path": null,
+      "content_type": null,
+      "size_bytes": null
+    },
+    {
+      "name": "medical_injury_page_url",
+      "value": "https://www.mauriceblackburn.com.au/injury-illness/medical-injury/",
+      "is_file": false,
+      "artifact_id": null,
+      "file_id": null,
+      "blob_path": null,
+      "content_type": null,
+      "size_bytes": null
+    },
+    {
+      "name": "class_actions_page_url",
+      "value": "https://www.mauriceblackburn.com.au/class-actions/",
+      "is_file": false,
+      "artifact_id": null,
+      "file_id": null,
+      "blob_path": null,
+      "content_type": null,
+      "size_bytes": null
+    },
+    {
+      "name": "free_claim_check_page_url",
+      "value": "https://www.mauriceblackburn.com.au/free-claim-check/",
+      "is_file": false,
+      "artifact_id": null,
+      "file_id": null,
+      "blob_path": null,
+      "content_type": null,
+      "size_bytes": null
+    },
+    {
+      "name": "our_offices_page_url",
+      "value": "https://www.mauriceblackburn.com.au/our-offices/",
+      "is_file": false,
+      "artifact_id": null,
+      "file_id": null,
+      "blob_path": null,
+      "content_type": null,
+      "size_bytes": null
+    },
+    {
+      "name": "homepage_url",
+      "value": "https://www.mauriceblackburn.com.au/",
+      "is_file": false,
+      "artifact_id": null,
+      "file_id": null,
+      "blob_path": null,
+      "content_type": null,
+      "size_bytes": null
+    },
+    {
+      "name": "ab_test_page_url",
+      "value": "https://main--maurice-blackburn--karadhakadobe.aem.live/",
+      "is_file": false,
+      "artifact_id": null,
+      "file_id": null,
+      "blob_path": null,
+      "content_type": null,
+      "size_bytes": null
+    }
+  ],
+  "steps": [
+    {
+      "title": "",
+      "prompt": "send this content to target and setup an AB test activity",
+      "talking_points": [
+        "Exports each content fragment variation to a Target HTML offer",
+        "Builds a draft A/B activity with a control, an even split and a defined success metric"
+      ],
+      "hardcoded_response": "I'll orchestrate this: export the fragment's variations to Target HTML offers, then build a draft A/B activity. First let me set up tracking and gather required inputs.\n\nOnly one workspace is accessible (Default Workspace), so offers and the activity will live there. Let me gather the remaining inputs.\n\nI have the workspace and CF. I need a few inputs from you before I export offers and build the A/B test.\n\nI have the fragment and all variation hero paths from the earlier read. Now let me get the model's Web visualization template.\n\nNow I'll activate the hero assets to the Publish tier so the images resolve anonymously.\n\nAssets queued for publish. Now I'll build the resolved HTML for all 4 variations and create the offers.\n\nAll 4 variations rendered to self-contained HTML with publish-tier image URLs. The skill requires confirmation before creating offers. Here's what I'll create in **Default Workspace**:\n\n| Offer name | Variation |\n|---|---|\n| `enquiry-support-followup-default-web` | Master (control) |\n| `enquiry-support-followup-workplace-injury-web` | Workplace Injury |\n| `enquiry-support-followup-road-accident-web` | Road Accident |\n| `enquiry-support-followup-class-action-registrations-web` | Class Action Registrations |\n\nThen a **draft A/B activity** on `{{ab_test_page_url}}` with these 4 as competing experiences, **All Visitors** audience, **even 25% split**, goal = **Enquiry completion (clicks on the enquiry button)**, Target reporting. Each experience contains general information only, with no sensitive or matter-specific data.\n\nI'll confirm the hero CSS selector against the live page during VEC authoring. Creating the 4 offers now.\n\nOffers must be created via direct tool calls, and the HTML is large — I'll write each to a file and pass it by reference.\n\nAll 4 offers created. Now I need to confirm the hero selector on the page. Let me fetch the live page HTML.\n\nI can't fetch that page to auto-detect the hero container, so I need you to confirm the selector.\n\nPlease continue.\n\nNow I'll assemble the 4 experiences (each replacing `.hero` with its offer HTML) and create the draft A/B VEC activity. Building the experiences payload file.\n\nDone. The content is in Target and the A/B test is set up as a **draft**.\n\n**Draft A/B activity:** [Maurice Blackburn Enquiry Support Content - A/B Test (REPLACE_WITH_ACTIVITY_ID)]({{target_ab_activity_url}})\n- **Page:** {{ab_test_page_url}} · injects on `.hero`\n- **Audience:** All Visitors (auto page-delivery segment)\n- **Split:** even, 25% each\n- **Goal:** Enquiry completion (clicks on the enquiry button), Target reporting\n- **State:** Saved/draft — not live\n\n**4 competing experiences → HTML offers (Default Workspace):**\n| Experience | Offer |\n|---|---|\n| A – Master (Control) | enquiry-support-followup-default-web (REPLACE_OFFER_ID_1) |\n| B – Workplace Injury | enquiry-support-followup-workplace-injury-web (REPLACE_OFFER_ID_2) |\n| C – Road Accident | enquiry-support-followup-road-accident-web (REPLACE_OFFER_ID_3) |\n| D – Class Action Registrations | enquiry-support-followup-class-action-registrations-web (REPLACE_OFFER_ID_4) |\n\nEach hero image uses publish-tier DAM URLs, and I activated those 4 assets to Publish. One check worth doing: open the hero image URLs in a logged-out/incognito browser to confirm they serve anonymously before you go live — if any shows blank, the asset just needs another moment to finish replicating.\n\nThree notes:\n- The offer HTML is embedded in each experience as a visual modification. The library offers exist too, but edits there won't auto-propagate into the activity given how VEC stores modifications — tell me if you'd rather I wire it differently.\n- The variants are journey-specific, so before going live I'd limit each one to visitors of the matching journey page rather than showing it to everyone, and keep personalisation based on volunteered context only, never inferred health or legal circumstances.\n- Legal and Compliance approval is still outstanding on the copy. Activation is a separate step. Want me to generate QA preview links, or activate it once you've verified the images and approvals?",
+      "reasoning_steps": [
+        {
+          "type": "thinking",
+          "content": "Interpreting the request for the account.",
+          "tool_name": "",
+          "arguments": {},
+          "result": ""
+        },
+        {
+          "type": "tool",
+          "content": "",
+          "tool_name": "skill",
+          "arguments": {
+            "skill_name": "Edge Delivery Services Dev"
+          },
+          "result": "Loaded skill for reading content fragments and exporting variations to Target HTML offers."
+        },
+        {
+          "type": "tool",
+          "content": "",
+          "tool_name": "mcp__target__list_workspaces",
+          "arguments": {
+            "__tool_context": {
+              "status_update": "Checking accessible Target workspaces for the account"
+            }
+          },
+          "result": "Only Default Workspace is accessible to the account, so offers and the activity will be created there."
+        },
+        {
+          "type": "tool",
+          "content": "",
+          "tool_name": "mcp__target__create_ab_activity",
+          "arguments": {
+            "name": "Maurice Blackburn Enquiry Support Content - A/B Test",
+            "workspace": "Default Workspace",
+            "offers_source": "cf:REPLACE_WITH_CONTENT_FRAGMENT_ID",
+            "state": "draft",
+            "__tool_context": {
+              "status_update": "Creating draft A/B activity with exported HTML offers"
+            }
+          },
+          "result": "Draft A/B activity REPLACE_WITH_ACTIVITY_ID created in Default Workspace with the fragment variations as HTML offers for the account."
+        },
+        {
+          "type": "thinking",
+          "content": "Synthesizing the findings into a response.",
+          "tool_name": "",
+          "arguments": {},
+          "result": ""
+        }
+      ],
+      "hardcoded_questions": [
+        {
+          "question": "What is the page URL the A/B test should run on (where the content gets injected)?",
+          "header": "Page URL",
+          "options": [
+            {
+              "label": "Homepage",
+              "description": "{{homepage_url}}"
+            },
+            {
+              "label": "Work injury",
+              "description": "{{work_injury_page_url}}"
+            },
+            {
+              "label": "Road injury",
+              "description": "{{road_injury_page_url}}"
+            },
+            {
+              "label": "Medical injury",
+              "description": "{{medical_injury_page_url}}"
+            },
+            {
+              "label": "Class actions",
+              "description": "{{class_actions_page_url}}"
+            },
+            {
+              "label": "Free claim check",
+              "description": "{{free_claim_check_page_url}}"
+            },
+            {
+              "label": "Our offices",
+              "description": "{{our_offices_page_url}}"
+            }
+          ],
+          "multi_select": false,
+          "required": true
+        },
+        {
+          "question": "What CSS selector identifies the hero/container to replace on that page? (e.g. `.hero` within `main`). If unsure, I can confirm against the page HTML during authoring.",
+          "header": "Selector",
+          "options": [
+            {
+              "label": "Hero",
+              "description": ""
+            },
+            {
+              "label": "Page Fold 1",
+              "description": ""
+            },
+            {
+              "label": "Page Fold 2",
+              "description": ""
+            },
+            {
+              "label": "Footer",
+              "description": ""
+            }
+          ],
+          "multi_select": false,
+          "required": false
+        },
+        {
+          "question": "Which single audience should the A/B test run under? All experiences share one audience and split traffic.",
+          "header": "Audience",
+          "options": [
+            {
+              "label": "All Visitors",
+              "description": "Everyone who hits the page"
+            },
+            {
+              "label": "Returning visitors with an incomplete enquiry",
+              "description": "Only where consent allows"
+            },
+            {
+              "label": "Work injury page visitors",
+              "description": ""
+            },
+            {
+              "label": "Road injury page visitors",
+              "description": ""
+            },
+            {
+              "label": "Class action page visitors",
+              "description": ""
+            }
+          ],
+          "multi_select": false,
+          "required": true
+        },
+        {
+          "question": "How should traffic be split across the 4 experiences?",
+          "header": "Traffic split",
+          "options": [
+            {
+              "label": "Even split (25% each)",
+              "description": "Default"
+            },
+            {
+              "label": "Custom weights",
+              "description": "Tell me the % per experience (must total 100)"
+            }
+          ],
+          "multi_select": false,
+          "required": false
+        },
+        {
+          "question": "How should success be measured? Specify metric type (Enquiry completion / Callback request / Engagement) and the trigger (clicked a CSS selector, viewed a page/URL, or reached an mbox).",
+          "header": "Success metric",
+          "options": [
+            {
+              "label": "Enquiry completion",
+              "description": ""
+            },
+            {
+              "label": "Callback request",
+              "description": ""
+            },
+            {
+              "label": "Engagement",
+              "description": ""
+            }
+          ],
+          "multi_select": false,
+          "required": true
+        }
+      ],
+      "hardcoded_artifacts": []
+    },
+    {
+      "title": "",
+      "prompt": "give me the link to the activity",
+      "talking_points": [
+        "Returns a verified link to the draft activity"
+      ],
+      "hardcoded_response": "Here's the link to the draft A/B activity:\n\n[Maurice Blackburn Enquiry Support Content - A/B Test (REPLACE_WITH_ACTIVITY_ID)]({{target_ab_activity_url}})",
+      "reasoning_steps": [
+        {
+          "type": "thinking",
+          "content": "Interpreting the request for the account.",
+          "tool_name": "",
+          "arguments": {},
+          "result": ""
+        },
+        {
+          "type": "tool",
+          "content": "",
+          "tool_name": "read",
+          "arguments": {
+            "path": "/workspace/target/activities/REPLACE_WITH_ACTIVITY_ID.json"
+          },
+          "result": "Activity is type ab_manual, state draft, named Maurice Blackburn Enquiry Support Content - A/B Test."
+        },
+        {
+          "type": "tool",
+          "content": "",
+          "tool_name": "execute_code",
+          "arguments": {
+            "language": "python",
+            "code": "print(f'{{target_activity_overview_url}}')"
+          },
+          "result": "Built the Target overview URL for the activity in the account's tenant."
+        },
+        {
+          "type": "tool",
+          "content": "",
+          "tool_name": "mcp__target__get_activity",
+          "arguments": {
+            "activity_id": "REPLACE_WITH_ACTIVITY_ID",
+            "__tool_context": {
+              "status_update": "Verifying draft activity link resolves"
+            }
+          },
+          "result": "Activity confirmed as a draft A/B test; link is valid to share with the account."
+        },
+        {
+          "type": "thinking",
+          "content": "Synthesizing the findings into a response.",
+          "tool_name": "",
+          "arguments": {},
+          "result": ""
+        }
+      ],
+      "hardcoded_artifacts": []
+    }
+  ],
+  "visualizations": [],
+  "next_visualization_id": 1
+}

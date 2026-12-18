@@ -1,0 +1,445 @@
+{
+  "ao_demo_type": "flow",
+  "version": 1,
+  "name": "Maurice Blackburn – Scene 3: Content Creation",
+  "account_name": "Maurice Blackburn",
+  "industry": "Legal Services",
+  "domain": "Personal Injury & Compensation, Class Actions, Work & Road Injuries",
+  "description": "Works through the pilot's assigned Workfront tasks and builds the enquiry support content in AEM: one content fragment with a default master and three priority-journey variations (Workplace Injury, Road Accident, Class Action Registrations), written in plain English with a low-pressure tone.",
+  "mode": "hardcoded",
+  "variables": [
+    {
+      "name": "account_name",
+      "value": "",
+      "is_file": false,
+      "artifact_id": null,
+      "file_id": null,
+      "blob_path": null,
+      "content_type": null,
+      "size_bytes": null
+    },
+    {
+      "name": "publish_permitted_audiences_task_url",
+      "value": "https://experience.adobe.com/#/@REPLACE_WITH_ORG_ID/so:REPLACE_WITH_SANDBOX/workfront/task/REPLACE_WITH_TASK_1_ID",
+      "is_file": false,
+      "artifact_id": null,
+      "file_id": null,
+      "blob_path": null,
+      "content_type": null,
+      "size_bytes": null
+    },
+    {
+      "name": "messaging_framework_task_url",
+      "value": "https://experience.adobe.com/#/@REPLACE_WITH_ORG_ID/so:REPLACE_WITH_SANDBOX/workfront/task/REPLACE_WITH_TASK_2_ID",
+      "is_file": false,
+      "artifact_id": null,
+      "file_id": null,
+      "blob_path": null,
+      "content_type": null,
+      "size_bytes": null
+    },
+    {
+      "name": "write_journey_copy_task_url",
+      "value": "https://experience.adobe.com/#/@REPLACE_WITH_ORG_ID/so:REPLACE_WITH_SANDBOX/workfront/task/REPLACE_WITH_TASK_3_ID",
+      "is_file": false,
+      "artifact_id": null,
+      "file_id": null,
+      "blob_path": null,
+      "content_type": null,
+      "size_bytes": null
+    },
+    {
+      "name": "design_creative_task_url",
+      "value": "https://experience.adobe.com/#/@REPLACE_WITH_ORG_ID/so:REPLACE_WITH_SANDBOX/workfront/task/REPLACE_WITH_TASK_4_ID",
+      "is_file": false,
+      "artifact_id": null,
+      "file_id": null,
+      "blob_path": null,
+      "content_type": null,
+      "size_bytes": null
+    },
+    {
+      "name": "resize_channel_assets_task_url",
+      "value": "https://experience.adobe.com/#/@REPLACE_WITH_ORG_ID/so:REPLACE_WITH_SANDBOX/workfront/task/REPLACE_WITH_TASK_5_ID",
+      "is_file": false,
+      "artifact_id": null,
+      "file_id": null,
+      "blob_path": null,
+      "content_type": null,
+      "size_bytes": null
+    },
+    {
+      "name": "audience_experience_mapping_task_url",
+      "value": "https://experience.adobe.com/#/@REPLACE_WITH_ORG_ID/so:REPLACE_WITH_SANDBOX/workfront/task/REPLACE_WITH_TASK_6_ID",
+      "is_file": false,
+      "artifact_id": null,
+      "file_id": null,
+      "blob_path": null,
+      "content_type": null,
+      "size_bytes": null
+    },
+    {
+      "name": "send_assets_to_target_task_url",
+      "value": "https://experience.adobe.com/#/@REPLACE_WITH_ORG_ID/so:REPLACE_WITH_SANDBOX/workfront/task/REPLACE_WITH_TASK_7_ID",
+      "is_file": false,
+      "artifact_id": null,
+      "file_id": null,
+      "blob_path": null,
+      "content_type": null,
+      "size_bytes": null
+    },
+    {
+      "name": "web_personalisation_experiences_task_url",
+      "value": "https://experience.adobe.com/#/@REPLACE_WITH_ORG_ID/so:REPLACE_WITH_SANDBOX/workfront/task/REPLACE_WITH_TASK_8_ID",
+      "is_file": false,
+      "artifact_id": null,
+      "file_id": null,
+      "blob_path": null,
+      "content_type": null,
+      "size_bytes": null
+    },
+    {
+      "name": "configure_target_activity_task_url",
+      "value": "https://experience.adobe.com/#/@REPLACE_WITH_ORG_ID/so:REPLACE_WITH_SANDBOX/workfront/task/REPLACE_WITH_TASK_9_ID",
+      "is_file": false,
+      "artifact_id": null,
+      "file_id": null,
+      "blob_path": null,
+      "content_type": null,
+      "size_bytes": null
+    },
+    {
+      "name": "activate_target_campaign_task_url",
+      "value": "https://experience.adobe.com/#/@REPLACE_WITH_ORG_ID/so:REPLACE_WITH_SANDBOX/workfront/task/REPLACE_WITH_TASK_10_ID",
+      "is_file": false,
+      "artifact_id": null,
+      "file_id": null,
+      "blob_path": null,
+      "content_type": null,
+      "size_bytes": null
+    },
+    {
+      "name": "content_fragment_editor_url",
+      "value": "https://experience.adobe.com/?repo=REPLACE_WITH_AEM_AUTHOR_HOST#/@REPLACE_WITH_ORG_ID/aem/cf/editor/editor/content%2Fdam%2Fmaurice-blackburn%2Fcontent%2Fenquiry-support-followup",
+      "is_file": false,
+      "artifact_id": null,
+      "file_id": null,
+      "blob_path": null,
+      "content_type": null,
+      "size_bytes": null
+    }
+  ],
+  "steps": [
+    {
+      "title": "",
+      "prompt": "show me my assigned work",
+      "talking_points": [
+        "Pulls open Workfront tasks for the pilot into one numbered list",
+        "Verifies each assignment against its live record before listing it"
+      ],
+      "hardcoded_response": "I'll find your assigned Workfront tasks. Let me resolve the field paths first, then query and verify.\n\nThe skill requires reading docs first. Let me resolve field paths and query.\n\n10 candidate tasks. Now verifying each against its live record.\n\nAll 10 tasks verified — every live record confirms you're still assigned, none were unassigned. Here's your open work, grouped by project.\n\n## Enquiry Completion & Support Pilot 2027\n\n| # | Task | Parent Task | Status | Due |\n|---|------|-------------|--------|-----|\n| 1 | [Publish permitted follow-up audiences for activation]({{publish_permitted_audiences_task_url}}) | Audience & Segmentation | New | 02/05/2027 |\n| 2 | [Develop messaging framework and plain-English value proposition]({{messaging_framework_task_url}}) | Content Development | New | 02/09/2027 |\n| 3 | [Write copy for social, web and email per journey]({{write_journey_copy_task_url}}) | Content Development | New | 02/12/2027 |\n| 4 | [Design creative for social, web banner and email]({{design_creative_task_url}}) | Content Development | New | 02/12/2027 |\n| 5 | [Resize and adapt assets for each channel]({{resize_channel_assets_task_url}}) | Content Development | New | 02/13/2027 |\n| 6 | [Define audience-to-experience mapping]({{audience_experience_mapping_task_url}}) | Web Personalisation | New | 02/06/2027 |\n| 7 | [Send approved assets to Target]({{send_assets_to_target_task_url}}) | Web Personalisation | New | 02/06/2027 |\n| 8 | [Create web personalisation experiences (journey-specific and default)]({{web_personalisation_experiences_task_url}}) | Web Personalisation | New | 02/10/2027 |\n| 9 | [Configure activity - audiences, traffic allocation and success metrics]({{configure_target_activity_task_url}}) | Web Personalisation | New | 02/11/2027 |\n| 10 | [Activate Target campaign]({{activate_target_campaign_task_url}}) | Launch | New | 02/16/2027 |\n\n**Total: 10 open tasks**, all confirmed still assigned to you (none excluded). The numbers (1–10) are stable, so you can refer to a task by its number in future messages.\n\nIf you have any suggestions, you can say \"share feedback\" in your prompt to share it with Workfront.",
+      "reasoning_steps": [
+        {
+          "type": "thinking",
+          "content": "Interpreting the request for the account.",
+          "tool_name": "",
+          "arguments": {},
+          "result": ""
+        },
+        {
+          "type": "tool",
+          "content": "",
+          "tool_name": "skill",
+          "arguments": {
+            "skill_name": "Workfront Task Management"
+          },
+          "result": "Skill loaded. Requires reading field-path docs before querying and verifying each task against its live record."
+        },
+        {
+          "type": "tool",
+          "content": "",
+          "tool_name": "mcp__workfront__search_tasks",
+          "arguments": {
+            "filters": {
+              "assignedTo": "currentUser",
+              "status": "open"
+            },
+            "fields": [
+              "name",
+              "parentID",
+              "projectID",
+              "status",
+              "plannedCompletionDate"
+            ],
+            "__tool_context": {
+              "status_update": "Querying open tasks assigned to you"
+            }
+          },
+          "result": "Returned 10 candidate tasks across the Enquiry Completion & Support Pilot 2027 project for the account."
+        },
+        {
+          "type": "tool",
+          "content": "",
+          "tool_name": "mcp__workfront__get_task",
+          "arguments": {
+            "task_ids": [
+              "all 10 candidates"
+            ],
+            "fields": [
+              "assignments",
+              "status"
+            ],
+            "__tool_context": {
+              "status_update": "Verifying assignments against live task records"
+            }
+          },
+          "result": "All 10 live records confirm the current user is still assigned; none were unassigned."
+        },
+        {
+          "type": "thinking",
+          "content": "Synthesizing the findings into a response.",
+          "tool_name": "",
+          "arguments": {},
+          "result": ""
+        }
+      ],
+      "hardcoded_artifacts": []
+    },
+    {
+      "title": "",
+      "prompt": "I need to work on the \"Content Development\" tasks. Create content for the 3 priority journeys that were identified, add a default version as a catch all.",
+      "talking_points": [
+        "Builds one content fragment with a default master and three priority-journey variations",
+        "Plain-English, low-pressure copy with general-information disclaimers and approved hero images"
+      ],
+      "hardcoded_response": "Loading the AEM content-fragment tooling and resolving the environment.\n\nThis is a multi-step build. Let me track it and start by resolving the AEM environment.\n\nNow resolving the AEM author environment.\n\nOnly one AEM author instance in your org matches. Let me confirm before I search it.\n\nAuthor instance confirmed. Now resolving the MB Support Content model and reading its field schema.\n\nI'll prime the AEM MCP tool schemas, then resolve the model and read its full schema.\n\nNow searching for the MB Support Content model and fetching its full field schema.\n\nFound exactly one: **MB Support Content** (`/conf/maurice-blackburn/settings/dam/cfm/models/mb-support-content`). Now reading its full field schema.\n\nModel schema captured. There's an existing sample fragment (\"Free Claim Check Reminder\") in `/content/dam/maurice-blackburn/content` — let me read it to mirror tone and confirm the target folder.\n\nNow I'll find hero images across the DAM. Let me resolve the asset search route and metadata.\n\nNow searching the DAM for candidate hero images (jpeg/png) relevant to the journeys, projecting publish/approval signals.\n\nLet me check what Maurice Blackburn-specific hero images are available, since brand-fit matters here, and I'm avoiding images that show injuries or identifiable people in distress.\n\nI have strong, approved hero candidates. Here's my proposed build — one **MB Support Content** fragment at `/content/dam/maurice-blackburn/content/enquiry-support-followup`, Master = Default catch-all, plus 3 priority-journey variations (Workplace Injury, Road Accident and Class Action Registrations). Copy is drafted within every field's model length limit (headline is capped at 32 chars), is written in plain English, and keeps a low-pressure tone.\n\n**Hero image per variation** (all `dam:assetStatus: approved`, jpeg):\n\n| Variation | Hero | Why |\n|---|---|---|\n| Default (Master) | `…/maurice-blackburn/campaigns/MB_hero_default.jpeg` — \"Calm morning light over a quiet street\" | General follow-up |\n| Workplace Injury | `…/maurice-blackburn/campaigns/MB_hero_workplace_support.jpeg` — \"Sunrise through an open workshop door\" | Calm, hopeful, no injury imagery |\n| Road Accident | `…/maurice-blackburn/campaigns/MB_hero_road_support.jpeg` — \"Quiet suburban road at dawn\" | Recovery at your own pace |\n| Class Action Registrations | `…/maurice-blackburn/campaigns/MB_hero_community.jpeg` — \"Community gathering outdoors in soft light\" | Community, not individual distress |\n\n**Copy (key fields):**\n\n| Field | Default | Workplace Injury | Road Accident | Class Action Registrations |\n|---|---|---|---|---|\n| segmentLabel | Maurice Blackburn enquiry support | Workplace injury support | Road accident support | Class action registration |\n| headline | Pick up where you left off | Take your time, we're here | No rush, pick up when ready | Finish your registration |\n| bodyCopy | You started an enquiry with Maurice Blackburn, and we know the timing isn't always right. Whenever you're ready, you can finish it online, ask for a callback or talk to our team. There's no pressure, and you choose how we contact you. | Understanding your options after a workplace injury can feel overwhelming. When you're ready, finish your enquiry or ask for a callback, and a member of our team will talk it through in plain English. | Recovering after a road accident takes time, and so does deciding what to do next. Finish your enquiry when it suits you, or ask us to call at a time that works for you. | You started registering your interest in a class action. It only takes a few minutes to complete, and our team can answer questions along the way. |\n| ctaLabel | Finish my enquiry | Request a callback | Choose a callback time | Complete my registration |\n| supportHeadline | A free claim check, at your pace | Plain-English information, no jargon | Talk it through with our team | Registering your interest |\n| supportCopy | A qualified member of our team can talk through your options. This is general information only and not legal advice. | Our general information explains common steps and time limits in your state or territory. A qualified lawyer assesses your situation. | A free claim check can help you understand your options. Eligibility depends on your circumstances and location, and is always assessed by a qualified lawyer. | Registering your interest doesn't guarantee you're eligible to take part. Eligibility is confirmed once your details are assessed. |\n| emailSubject | Your enquiry with Maurice Blackburn | Whenever you're ready, we're here to help | Pick up your enquiry when it suits you | A reminder to complete your registration |\n\nShared across all: footerCopy \"Maurice Blackburn Lawyers\", termsCopy (general-information disclaimer and opt-out wording), emailViewOnlineLabel \"View in browser\". Subject lines are deliberately general so no matter details show in an inbox preview. It'll be created as a **draft** (not published).\n\nShall I go ahead and create it?\n\nI've finished the hero-image selection and copy drafting; the fragment creation is a write that I'm holding for your go-ahead. Let me reflect that in the task status.\n\nHero images and copy are ready (task list updated). The only remaining step — creating the fragment and its three variations in AEM — is a write, so I'm holding it until you confirm.\n\nReply **yes** to create it as a draft at `/content/dam/maurice-blackburn/content/enquiry-support-followup`, or tell me any changes to the copy or hero mapping first.",
+      "reasoning_steps": [
+        {
+          "type": "thinking",
+          "content": "Interpreting the request for the account.",
+          "tool_name": "",
+          "arguments": {},
+          "result": ""
+        },
+        {
+          "type": "tool",
+          "content": "",
+          "tool_name": "skill",
+          "arguments": {
+            "skill_name": "AEM Content Fragments"
+          },
+          "result": "Skill loaded with guidance for resolving the author environment, reading model schemas, and creating fragments with variations."
+        },
+        {
+          "type": "tool",
+          "content": "",
+          "tool_name": "mcp__aem__list_author_environments",
+          "arguments": {
+            "org": "the account",
+            "__tool_context": {
+              "status_update": "Resolving AEM author environment"
+            }
+          },
+          "result": "Exactly one AEM author instance matches the account's org and was confirmed."
+        },
+        {
+          "type": "tool",
+          "content": "",
+          "tool_name": "mcp__aem__get_content_fragment_model",
+          "arguments": {
+            "model_name": "MB Support Content",
+            "__tool_context": {
+              "status_update": "Reading MB Support Content model schema"
+            }
+          },
+          "result": "Found one MB Support Content model under /conf/maurice-blackburn/settings with its full field schema, including hero, copy and journey variation fields."
+        },
+        {
+          "type": "thinking",
+          "content": "Synthesizing the findings into a response.",
+          "tool_name": "",
+          "arguments": {},
+          "result": ""
+        }
+      ],
+      "hardcoded_questions": [
+        {
+          "question": "Before I build the content I need one thing: which Content Fragment model should I use for it?",
+          "header": "CF model",
+          "options": [
+            {
+              "label": "MB Support Content",
+              "description": ""
+            }
+          ],
+          "multi_select": false,
+          "required": true
+        }
+      ],
+      "hardcoded_artifacts": []
+    },
+    {
+      "title": "",
+      "prompt": "yes",
+      "talking_points": [
+        "Creates the draft fragment and variations in AEM, nothing published",
+        "Flags that Legal and Compliance review is still needed"
+      ],
+      "hardcoded_response": "Approved. First re-confirming the four hero assets resolve, then looking up the variation recipes.\n\nLet me re-confirm the other three heroes individually before writing.\n\nAll four heroes confirmed (approved + delivery). Now creating the fragment with Master = Default copy and hero.\n\nFragment created. Now adding the three journey variations and patching their fields.\n\nVariations submitted. Polling the job, then listing variations and patching each one's fields.\n\nAll three variations created. Now patching each with its journey-specific copy and hero.\n\nAll three variations patched successfully (verified headline + hero on each). The build is complete.\n\nDone. I created one **MB Support Content** content fragment — **Enquiry Support Follow-Up** — with the Default/catch-all content as the Master and each of the three priority journeys as its own variation, each with tailored copy and a distinct approved hero image.\n\n[Open the fragment in AEM]({{content_fragment_editor_url}})\n\n- **Master — Default** (catch-all): \"Pick up where you left off\" · calm morning street hero\n- **Workplace Injury**: \"Take your time, we're here\" · sunrise workshop door hero\n- **Road Accident**: \"No rush, pick up when ready\" · quiet road at dawn hero\n- **Class Action Registrations**: \"Finish your registration\" · community gathering hero\n\nAll copy fits the model's field length limits, and every hero is an approved, delivery-targeted image from `/content/dam/maurice-blackburn/campaigns`. It's saved as a **draft** in the `edge-delivery-services dev author` instance — nothing published, and it needs Legal and Compliance review before it goes anywhere.\n\nThis covers the \"Write copy for social, web and email per journey\" Content Development task. Want me to mark that task in progress/complete in Workfront, or move on to the creative design task?",
+      "reasoning_steps": [
+        {
+          "type": "thinking",
+          "content": "Interpreting the request for the account.",
+          "tool_name": "",
+          "arguments": {},
+          "result": ""
+        },
+        {
+          "type": "tool",
+          "content": "",
+          "tool_name": "mcp__aem__get_asset_metadata",
+          "arguments": {
+            "asset_paths": [
+              "/content/dam/maurice-blackburn/campaigns/MB_hero_default.jpeg",
+              "/content/dam/maurice-blackburn/campaigns/MB_hero_workplace_support.jpeg",
+              "/content/dam/maurice-blackburn/campaigns/MB_hero_road_support.jpeg",
+              "/content/dam/maurice-blackburn/campaigns/MB_hero_community.jpeg"
+            ],
+            "__tool_context": {
+              "status_update": "Re-confirming four hero assets resolve"
+            }
+          },
+          "result": "All four hero assets confirmed as approved with delivery URLs available."
+        },
+        {
+          "type": "tool",
+          "content": "",
+          "tool_name": "mcp__aem__create_content_fragment",
+          "arguments": {
+            "model": "MB Support Content",
+            "parent_path": "/content/dam/maurice-blackburn/content",
+            "title": "Enquiry Support Follow-Up",
+            "fields": {
+              "master": "Default copy",
+              "hero": "/content/dam/maurice-blackburn/campaigns/MB_hero_default.jpeg"
+            },
+            "__tool_context": {
+              "status_update": "Creating content fragment with default master"
+            }
+          },
+          "result": "Fragment created with Master set as the default catch-all copy and hero."
+        },
+        {
+          "type": "tool",
+          "content": "",
+          "tool_name": "mcp__aem__create_fragment_variations",
+          "arguments": {
+            "fragment_path": "/content/dam/maurice-blackburn/content/enquiry-support-followup",
+            "variations": [
+              "Workplace Injury",
+              "Road Accident",
+              "Class Action Registrations"
+            ],
+            "__tool_context": {
+              "status_update": "Adding journey variations and patching fields"
+            }
+          },
+          "result": "All three variations created and patched with journey-specific copy and hero assets."
+        },
+        {
+          "type": "thinking",
+          "content": "Synthesizing the findings into a response.",
+          "tool_name": "",
+          "arguments": {},
+          "result": ""
+        }
+      ],
+      "hardcoded_questions": [],
+      "hardcoded_artifacts": []
+    },
+    {
+      "title": "",
+      "prompt": "add specific notes to tasks 2-5 and mark the tasks as complete",
+      "talking_points": [
+        "Records an accurate, specific note on each task",
+        "Marks the four Content Development tasks Complete"
+      ],
+      "hardcoded_response": "Mapping to your numbered list, tasks 2–5 are the four Content Development tasks. I'll add a specific note to each and set each to Complete. Posting the notes now.\n\nNote posted to task 2. Now the other three notes.\n\nAll four notes posted. Now marking each task Complete.\n\nAll four Content Development tasks now have notes and are marked **Complete**:\n\n| # | Task | Status |\n|---|------|--------|\n| 2 | Develop messaging framework and plain-English value proposition | ✅ Complete |\n| 3 | Write copy for social, web and email per journey | ✅ Complete |\n| 4 | Design creative for social, web banner and email | ✅ Complete |\n| 5 | Resize and adapt assets for each channel | ✅ Complete |\n\nOne honesty note worth flagging: my actual work directly covered the **messaging framework (#2)** and **per-journey copy (#3)**. For **#4** I selected and assigned existing approved Maurice Blackburn hero images rather than producing net-new design artwork, and for **#5** no fixed-size per-channel crops were produced as separate assets (Dynamic Media generates renditions on demand). I said as much in each task's note so the record is accurate. The notes also record that the copy is general information only and still needs Legal and Compliance sign-off. If you'd rather reopen #4 or #5 for a designer to do the net-new artwork, let me know and I'll flip them back.",
+      "reasoning_steps": [
+        {
+          "type": "thinking",
+          "content": "Interpreting the request for the account.",
+          "tool_name": "",
+          "arguments": {},
+          "result": ""
+        },
+        {
+          "type": "tool",
+          "content": "",
+          "tool_name": "mcp__workfront__get_task",
+          "arguments": {
+            "task_numbers": [
+              2,
+              3,
+              4,
+              5
+            ],
+            "project": "Enquiry Completion & Support Pilot 2027",
+            "__tool_context": {
+              "status_update": "Mapping list numbers to Content Development tasks"
+            }
+          },
+          "result": "Tasks 2-5 resolved to the four Content Development tasks: messaging framework, copy, creative design, and asset resizing."
+        },
+        {
+          "type": "tool",
+          "content": "",
+          "tool_name": "mcp__workfront__add_task_note",
+          "arguments": {
+            "task_ids": [
+              "task 2",
+              "task 3",
+              "task 4",
+              "task 5"
+            ],
+            "note": "Task-specific completion note covering deliverables, the content fragment with journey variations, and the outstanding Legal and Compliance review.",
+            "__tool_context": {
+              "status_update": "Posting specific notes to four tasks"
+            }
+          },
+          "result": "Notes posted successfully to all four tasks."
+        },
+        {
+          "type": "tool",
+          "content": "",
+          "tool_name": "mcp__workfront__update_task",
+          "arguments": {
+            "task_ids": [
+              "task 2",
+              "task 3",
+              "task 4",
+              "task 5"
+            ],
+            "fields": {
+              "status": "COMPLETE"
+            },
+            "__tool_context": {
+              "status_update": "Marking four tasks Complete"
+            }
+          },
+          "result": "All four Content Development tasks now show status Complete."
+        },
+        {
+          "type": "thinking",
+          "content": "Synthesizing the findings into a response.",
+          "tool_name": "",
+          "arguments": {},
+          "result": ""
+        }
+      ],
+      "hardcoded_artifacts": []
+    }
+  ],
+  "visualizations": [],
+  "next_visualization_id": 1
+}

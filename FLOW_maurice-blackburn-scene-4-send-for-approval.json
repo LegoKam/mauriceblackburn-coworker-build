@@ -1,0 +1,123 @@
+{
+  "ao_demo_type": "flow",
+  "version": 1,
+  "name": "Maurice Blackburn – Scene 4: Send for Approval",
+  "account_name": "Maurice Blackburn",
+  "industry": "Legal Services",
+  "domain": "Personal Injury & Compensation, Class Actions, Work & Road Injuries",
+  "description": "Sends the enquiry support content (a default version plus three priority-journey variants, each with Web, Social and Email outputs) for Workfront approval. Assets are exported as PNG, uploaded to Frame.io against the “Resize and adapt assets for each channel” task, and routed through the approval template you choose, with Legal checking advertising and solicitation rules.",
+  "mode": "flexible",
+  "variables": [
+    {
+      "name": "account_name",
+      "value": "",
+      "is_file": false,
+      "artifact_id": null,
+      "file_id": null,
+      "blob_path": null,
+      "content_type": null,
+      "size_bytes": null
+    },
+    {
+      "name": "task_document_approvals_url",
+      "value": "https://experience.adobe.com/#/@REPLACE_WITH_ORG_ID/so:REPLACE_WITH_SANDBOX/workfront/task/REPLACE_WITH_TASK_5_ID/documents?folderID=REPLACE_WITH_FOLDER_ID&rail=approvals",
+      "is_file": false,
+      "artifact_id": null,
+      "file_id": null,
+      "blob_path": null,
+      "content_type": null,
+      "size_bytes": null
+    }
+  ],
+  "steps": [
+    {
+      "title": "",
+      "prompt": "Send all content assets for approval",
+      "talking_points": [
+        "Exports every version and channel output as PNG and uploads to Frame.io",
+        "Attaches the approval template you choose to the linked Workfront task"
+      ],
+      "hardcoded_response": "I found the **Enquiry Support Follow-Up Content** with 4 versions:\n\n- **Default**: general reminder to finish an enquiry, request a callback or talk to the team\n- **Workplace Injury**: plain-English support with an optional callback\n- **Road Accident**: finish at your own pace, or choose a callback time\n- **Class Action Registrations**: complete a registration started online\n\nEach version has **Web, Social and Email** outputs, all are ready to export as PNG files.\n\nDone. I exported **12 PNG assets** (4 versions across 3 channel outputs) and uploaded them to Frame.io in **Enquiry Completion & Support Pilot 2027 / Resize and adapt assets for each channel**.\n\nThe **Creative & Legal Review** template is now attached to the Workfront task **Resize and adapt assets for each channel**. The Creative Lead and Legal reviewers have been notified and the task status is **Pending Approval**. Legal will check the copy against advertising and solicitation rules by jurisdiction, and confirm there are no guaranteed outcomes or pressure tactics.\n\n[Open the task document approvals]({{task_document_approvals_url}})",
+      "reasoning_steps": [
+        {
+          "type": "thinking",
+          "content": "Interpreting the request for the account.",
+          "tool_name": "",
+          "arguments": {},
+          "result": ""
+        },
+        {
+          "type": "tool",
+          "content": "",
+          "tool_name": "mcp__aep__find_creative_assets",
+          "arguments": {
+            "query": "Enquiry Support Follow-Up Content",
+            "include_variants": true,
+            "__tool_context": {
+              "status_update": "Finding the Enquiry Support Follow-Up Content and its variants"
+            }
+          },
+          "result": "Found the Enquiry Support Follow-Up Content for the account with 4 versions: Default, Workplace Injury, Road Accident and Class Action Registrations. Each has Web, Social and Email outputs."
+        },
+        {
+          "type": "tool",
+          "content": "",
+          "tool_name": "skill",
+          "arguments": {
+            "skill_name": "Export Offer Assets To PNG"
+          },
+          "result": "Skill loaded. It exports each content version and channel output as PNG and uploads the files to a specified Frame.io folder."
+        },
+        {
+          "type": "tool",
+          "content": "",
+          "tool_name": "mcp__workfront__list_approval_templates",
+          "arguments": {
+            "project_name": "Enquiry Completion & Support Pilot 2027",
+            "task_name": "Resize and adapt assets for each channel",
+            "__tool_context": {
+              "status_update": "Listing approval templates in Workfront"
+            }
+          },
+          "result": "Found 4 approval templates: Creative & Legal Review, Brand & Accessibility Sign-Off, Privacy & Consent Review, Executive Marketing Approval. Asking the user which template to attach."
+        },
+        {
+          "type": "thinking",
+          "content": "Synthesizing the findings into a response.",
+          "tool_name": "",
+          "arguments": {},
+          "result": ""
+        }
+      ],
+      "hardcoded_questions": [
+        {
+          "question": "Which approval workflow should i use?",
+          "header": "Approval Flow",
+          "options": [
+            {
+              "label": "Creative & Legal Review",
+              "description": ""
+            },
+            {
+              "label": "Brand & Accessibility Sign-Off",
+              "description": ""
+            },
+            {
+              "label": "Privacy & Consent Review",
+              "description": ""
+            },
+            {
+              "label": "Executive Marketing Approval",
+              "description": ""
+            }
+          ],
+          "multi_select": false,
+          "required": true
+        }
+      ],
+      "hardcoded_artifacts": []
+    }
+  ],
+  "visualizations": [],
+  "next_visualization_id": 1
+}

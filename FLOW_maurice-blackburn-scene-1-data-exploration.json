@@ -1,0 +1,3660 @@
+{
+  "ao_demo_type": "flow",
+  "version": 1,
+  "name": "Maurice Blackburn – Scene 1: Data Exploration",
+  "account_name": "Maurice Blackburn",
+  "industry": "Legal Services",
+  "domain": "Personal Injury & Compensation, Class Actions, Work & Road Injuries",
+  "description": "Maurice Blackburn has an opportunity to adopt retail-grade marketing sophistication while preserving the empathy, confidentiality, trust and professional integrity expected of a legal firm. This scene explores enquiry and accepted-matter data across life-event journeys, shows how speed of first response drives outcomes, and sizes a governed, permission-based opportunity to lift enquiry conversion. All figures are illustrative.",
+  "mode": "flexible",
+  "variables": [
+    {
+      "name": "account_name",
+      "value": "",
+      "is_file": false,
+      "artifact_id": null,
+      "file_id": null,
+      "blob_path": null,
+      "content_type": null,
+      "size_bytes": null
+    },
+    {
+      "name": "component_catalog_url",
+      "value": "https://cdn.experience.adobe.net/solutions/Adobe-dxue-coworker-ui-experience/assets/component-catalog.f2f7902bccd7fbfc.json",
+      "is_file": false,
+      "artifact_id": null,
+      "file_id": null,
+      "blob_path": null,
+      "content_type": null,
+      "size_bytes": null
+    }
+  ],
+  "steps": [
+    {
+      "title": "",
+      "prompt": "i'm prepping for the executive pack next week. can you show me how completed enquiries and accepted matters break down across {{account_name}} segments over the last year?",
+      "talking_points": [
+        "Single view of enquiries and accepted matters across 18 journey, channel, device and jurisdiction segments",
+        "Built on aggregated analytics, kept separate from confidential case records"
+      ],
+      "hardcoded_response": "[[visualization:1]]\n\n[[visualization:2]]\n\n[[visualization:3]]\n\nI've built the dashboard on the **Maurice Blackburn - Enquiry & Matter Funnel** data view. It covers the last 12 full months (Dec 1, 2025 – Nov 30, 2026), so December 2026 so far isn't included. All figures are illustrative. There are three views:\n\n1. **Main chart:** completed enquiries as bars with accepted matters drawn as a line on top, one bar per segment. Its \"Open in CJA\" button opens the same setup as a Workspace project.\n2. **Headline numbers:** 24,000 completed enquiries from 48,000 enquiry starts. About 20 in every 100 completed enquiries become accepted matters, and 50% of enquiry starts are abandoned before completion.\n3. **Segment table:** the 18 segments with enquiry starts, completed enquiries, accepted matters, form abandonment, enquiry-to-matter rate and share of completed enquiries. It can be exported to CSV.\n\n**What stands out**\n- **Two journeys carry the volume.** Workplace injury (7,900) and road accident (5,300) are 13,200 of the 24,000 completed enquiries (55%).\n- **Half of enquiry starts aren't completed.** Abandonment is highest on mobile (56%), in medical negligence (57%) and in superannuation and insurance claims (56%).\n- **Referral partners and unions convert best.** 26% of their completed enquiries become accepted matters, against 16% for direct and phone.\n- **AI search is small but converts above average.** AI search and assistants bring 1,900 completed enquiries (8%), and 23% become accepted matters.\n- **Mobile lags desktop.** Mobile enquiries convert to accepted matters at 18% against 22% on desktop, even though mobile is 62% of enquiry starts.\n\n**Two caveats**\n- **Segments overlap,** so the bars don't add up to the total. Each family (journey, channel, device, jurisdiction) adds up to 24,000 on its own.\n- **Figures are illustrative,** not Maurice Blackburn performance data. Journeys come from the category people choose on the enquiry form and aren't inferred from behaviour or health information. Matter acceptance isn't the only measure of success.\n\n**What I used**\n\n| Item | What it is | Why |\n|---|---|---|\n| Data view | Maurice Blackburn - Enquiry & Matter Funnel | Aggregated marketing analytics, kept separate from confidential case records |\n| Measures | Completed Enquiries, Accepted Matters, Enquiry starts | Enquiries are the bars, matters are the line, and starts give the abandonment figure |\n| Segments | 18 segments, grouped as life-event journey, enquiry channel, device and jurisdiction | The groups you asked to break the numbers down by |\n| Time period | Dec 1, 2025 – Nov 30, 2026 | The last 12 full months |\n\nI matched \"enquiries\" to **Completed Enquiries** and \"accepted matters\" to **Accepted Matters**. Should I save those two mappings for next time?\n\nDo you want a monthly trend of enquiries and accepted matters for the main journeys? It would show whether any journey is growing or slipping through the year.",
+      "reasoning_steps": [
+        {
+          "type": "thinking",
+          "content": "Interpreting the request for the account.",
+          "tool_name": "",
+          "arguments": {},
+          "result": ""
+        },
+        {
+          "type": "tool",
+          "content": "",
+          "tool_name": "skill",
+          "arguments": {
+            "skill_name": "Customer Journey Analytics Dashboard Builder"
+          },
+          "result": "Loaded guidance for building CJA data view dashboards with bar and line combo charts, summary numbers and Workspace project links."
+        },
+        {
+          "type": "tool",
+          "content": "",
+          "tool_name": "mcp__cja__list_data_views",
+          "arguments": {
+            "query": "Maurice Blackburn Enquiry",
+            "__tool_context": {
+              "status_update": "Finding the enquiry and matter funnel data view"
+            }
+          },
+          "result": "Found data view 'Maurice Blackburn - Enquiry & Matter Funnel' with completed enquiries, enquiry starts, accepted matters and segment components."
+        },
+        {
+          "type": "tool",
+          "content": "",
+          "tool_name": "mcp__cja__run_report",
+          "arguments": {
+            "data_view": "Maurice Blackburn - Enquiry & Matter Funnel",
+            "dimension": "segment",
+            "metrics": [
+              "completed_enquiries",
+              "accepted_matters",
+              "enquiry_starts"
+            ],
+            "date_range": "2025-12-01/2026-11-30",
+            "__tool_context": {
+              "status_update": "Pulling 12-month enquiries and accepted matters by segment"
+            }
+          },
+          "result": "Returned the account's segment breakdown: 24,000 completed enquiries from 48,000 starts, 4,800 accepted matters and 50% form abandonment."
+        },
+        {
+          "type": "thinking",
+          "content": "Synthesizing the findings into a response.",
+          "tool_name": "",
+          "arguments": {},
+          "result": ""
+        }
+      ],
+      "hardcoded_artifacts": []
+    },
+    {
+      "title": "",
+      "prompt": "hang on, a 20% enquiry-to-matter rate seems low. is that mostly down to slow first responses? how do enquiries answered quickly compare with slower ones, and is there anything we could do about it?",
+      "talking_points": [
+        "Links speed of first human response to engagement and accepted matters",
+        "Shows where slow responses concentrate and which permission-based follow-up works best"
+      ],
+      "hardcoded_response": "Partly. Speed of first human response is the biggest lever I can see. Here's how enquiries answered within an hour compare with slower ones, where slow responses concentrate, and which follow-up approaches work best where permission exists.\n\n[[visualization:4]]\n\n[[visualization:5]]\n\n[[visualization:6]]\n\n[[visualization:7]]\n\n**What stands out**\n- **Fast responses punch above their weight.** Enquiries answered within an hour are 29% of completed enquiries but 41% of accepted matters (28% convert). Those waiting over 24 hours are 25% of enquiries and 19% of matters (15% convert).\n- **People stay engaged when we answer quickly.** After 7 days, 72% of enquirers answered within an hour are still engaged, against 52% for 1 to 24 hours and 31% for over 24 hours.\n- **Slow responses concentrate in a few places.** Of 6,000 enquiries waiting over 24 hours, 52% were on mobile and 45% came after hours. 1,900 had asked for a callback.\n- **A human callback is the strongest follow-up.** Where a callback was requested but not reached, a retry completes the enquiry 21.3% of the time, ahead of opted-in SMS (10.6%) and email (8.9%). Callbacks also lead after the consent step (17.9%).\n- **Little can be done before contact details are given.** For people who leave at the first step, only on-site options such as a shorter mobile form (5.1%) or a plain-English guide (6.8%) apply.\n\n**Caveats**\n- **Figures are illustrative.** Likelihoods are modelled, so treat them as indicative until a pilot tests them.\n- **Correlation isn't proof.** People who enquire in business hours may be more ready to proceed, and some matters are simply more complex.\n- **Follow-up only where permission and applicable law allow.** Notifications never reveal matter details, and we use no pressure tactics.\n\nDo you want me to size what this could be worth and how many incomplete enquiries we can appropriately follow up?",
+      "reasoning_steps": [
+        {
+          "type": "thinking",
+          "content": "Interpreting the request for the account.",
+          "tool_name": "",
+          "arguments": {},
+          "result": ""
+        },
+        {
+          "type": "tool",
+          "content": "",
+          "tool_name": "run_sql",
+          "arguments": {
+            "db_name": "mb_intake_funnel",
+            "sql": "SELECT response_band, COUNT(*) AS enquiries, SUM(accepted_flag) AS matters, AVG(engaged_day7) AS engaged_day7 FROM enquiry_summary GROUP BY 1",
+            "__tool_context": {
+              "status_update": "Comparing enquiries by time to first human response"
+            }
+          },
+          "result": "Enquiries answered within 1 hour are 29% of completed enquiries but 41% of accepted matters; 72% still engaged at day 7 against 31% for responses over 24 hours."
+        },
+        {
+          "type": "tool",
+          "content": "",
+          "tool_name": "run_sql",
+          "arguments": {
+            "db_name": "mb_intake_funnel",
+            "sql": "SELECT segment, COUNT(*) AS slow_responses FROM enquiry_summary WHERE hours_to_first_response>24 GROUP BY 1 ORDER BY 2 DESC",
+            "__tool_context": {
+              "status_update": "Sizing slow first responses by segment"
+            }
+          },
+          "result": "Slow first responses concentrate in mobile and after-hours enquiries and in callback requests that were not reached."
+        },
+        {
+          "type": "tool",
+          "content": "",
+          "tool_name": "run_sql",
+          "arguments": {
+            "db_name": "mb_intake_funnel",
+            "sql": "SELECT last_step_reached, followup_type, AVG(completed_after_followup) AS likelihood FROM followup_outcomes WHERE followup_permission=true GROUP BY 1,2",
+            "__tool_context": {
+              "status_update": "Finding the most effective permitted follow-up approaches"
+            }
+          },
+          "result": "Human callback shows the highest likelihood of completing an enquiry, strongest after a callback was requested but not reached."
+        },
+        {
+          "type": "thinking",
+          "content": "Synthesizing the findings into a response.",
+          "tool_name": "",
+          "arguments": {},
+          "result": ""
+        }
+      ],
+      "hardcoded_artifacts": []
+    },
+    {
+      "title": "",
+      "prompt": "if we went after the enquiries we're losing, what could it be worth and how many could we appropriately follow up? and what would we need to get going?",
+      "talking_points": [
+        "Sizes a hypothetical lift from 2% to 3% enquiry conversion and a permitted follow-up audience",
+        "Turns the insight into a pilot brief with guardrails, measures and owners"
+      ],
+      "hardcoded_response": "I've worked down from all incomplete enquiries to the ones we can appropriately follow up, sized the upside by journey for a lift in enquiry conversion from 2% to 3%, and drafted a pilot brief.\n\n[[visualization:8]]\n\n[[visualization:9]]\n\n[[visualization:10]]\n\n[[visualization:11]]\n\n**What stands out**\n- **7,200 incomplete enquiries are a realistic first audience.** That's 30% of 24,000 incomplete enquiry starts, after removing those who left before giving contact details (7,200), those with no follow-up permission (8,100), and existing clients, urgent or complex matters (routed to staff) and restricted jurisdictions (1,500).\n- **A lift from 2% to 3% adds about 12,000 enquiries a year.** At an unchanged 20% enquiry-to-matter rate, that is about 2,400 more accepted matters a year (1,000 enquiries and 200 matters a month).\n- **Three journeys make up two-thirds of the upside.** Workplace injury (790), road accident (530) and class action registrations (280) are 1,600 of the 2,400 additional matters (67%).\n- **Workplace injury is the natural pilot.** It has the highest volume (7,900 enquiries) and the largest follow-up audience (2,070).\n\n**Caveats**\n- **These figures are hypothetical,** not Maurice Blackburn performance data or forecasts. They assume unchanged enquiry quality, intake capacity and acceptance rates.\n- **Follow-up reaches only part of the uplift.** The rest depends on form, content and response-time improvements.\n- **The aim is better access and service,** not maximising claims regardless of merit. Programme cost isn't included.\n\nFour items need an owner before we start: **Legal and Compliance** for copy and solicitation rules by jurisdiction, **Privacy** for consent and retention, **Intake and Contact Centre** for capacity, and **Data** for the CRM and CJA identifiers.\n\nShould I create the Crawl-phase project plan, with workstreams, owners and timeline, and the setup task list for this pilot?",
+      "reasoning_steps": [
+        {
+          "type": "thinking",
+          "content": "Interpreting the request for the account.",
+          "tool_name": "",
+          "arguments": {},
+          "result": ""
+        },
+        {
+          "type": "tool",
+          "content": "",
+          "tool_name": "run_sql",
+          "arguments": {
+            "db_name": "mb_intake_funnel",
+            "sql": "SELECT COUNT(*) AS incomplete, SUM(has_contact_details) AS contactable, SUM(followup_permission) AS permitted, SUM(NOT excluded_or_human_routed) AS audience FROM incomplete_enquiries WHERE followup_permission_checked=true",
+            "__tool_context": {
+              "status_update": "Building the permitted follow-up audience funnel"
+            }
+          },
+          "result": "Funnel: of 24,000 incomplete starts, 16,800 gave contact details, 8,700 gave follow-up permission and 7,200 remain after exclusions, 30% of the base."
+        },
+        {
+          "type": "tool",
+          "content": "",
+          "tool_name": "execute_code",
+          "arguments": {
+            "language": "python",
+            "code": "visits=1_200_000; extra=visits*(0.03-0.02); matters=extra*0.20; share=journey_enquiries/journey_enquiries.sum()*extra; print(extra, matters, share*journey_accept_rate)"
+          },
+          "result": "Hypothetical uplift from 2% to 3% enquiry conversion: about 12,000 additional enquiries and 2,400 accepted matters a year; three journeys account for two-thirds."
+        },
+        {
+          "type": "tool",
+          "content": "",
+          "tool_name": "skill",
+          "arguments": {
+            "skill_name": "Pilot Brief"
+          },
+          "result": "Loaded the pilot brief template covering objective, audience, channels, consent and suppression rules, measurement and prerequisites to launch."
+        },
+        {
+          "type": "thinking",
+          "content": "Synthesizing the findings into a response.",
+          "tool_name": "",
+          "arguments": {},
+          "result": ""
+        }
+      ],
+      "hardcoded_artifacts": []
+    }
+  ],
+  "visualizations": [
+    {
+      "visualization_id": 1,
+      "title": "Completed Enquiries: Accepted Matters by Segment (Dec 2025 - Nov 2026)",
+      "alt": "Completed Enquiries: Accepted Matters by Segment (Dec 2025 - Nov 2026)",
+      "surface": {
+        "catalog_id": "{{component_catalog_url}}",
+        "components": [
+          {
+            "action": {
+              "payload": {
+                "dataId": "dv_REPLACE_WITH_MB_ENQUIRY_FUNNEL_DATA_VIEW_ID",
+                "definition": {
+                  "aiAssisted": 0,
+                  "countRepeatInstances": true,
+                  "creationSource": "analyze-in-cja",
+                  "currentWorkspaceIndex": 0,
+                  "showAnnotations": true,
+                  "version": "106",
+                  "viewDensity": "expanded",
+                  "workspaces": [
+                    {
+                      "id": "1b98fbe4-6680-4a11-9ba1-192ec42b7170",
+                      "name": "",
+                      "panels": [
+                        {
+                          "collapsed": false,
+                          "dataView": {
+                            "__entity__": true,
+                            "__metaData__": {
+                              "name": "Maurice Blackburn - Enquiry & Matter Funnel",
+                              "rsid": "dv_REPLACE_WITH_MB_ENQUIRY_FUNNEL_DATA_VIEW_ID"
+                            },
+                            "id": "dv_REPLACE_WITH_MB_ENQUIRY_FUNNEL_DATA_VIEW_ID",
+                            "type": "ReportSuite"
+                          },
+                          "dateRange": {
+                            "__entity__": true,
+                            "__metaData__": {
+                              "definition": "tm-12m/tm",
+                              "name": "Last 12 full months"
+                            },
+                            "type": "DateRange"
+                          },
+                          "datesAreRelativeToPanel": false,
+                          "description": "",
+                          "id": "111b8aaa-62f2-4d1a-8a78-9cb3d8b9b45c",
+                          "name": "Completed Enquiries & Accepted Matters by Segment (last 12 full months)",
+                          "position": {
+                            "autoSize": true,
+                            "width": 100,
+                            "x": 0,
+                            "y": 0
+                          },
+                          "reportSuite": {
+                            "__entity__": true,
+                            "__metaData__": {
+                              "name": "Maurice Blackburn - Enquiry & Matter Funnel",
+                              "rsid": "dv_REPLACE_WITH_MB_ENQUIRY_FUNNEL_DATA_VIEW_ID"
+                            },
+                            "id": "dv_REPLACE_WITH_MB_ENQUIRY_FUNNEL_DATA_VIEW_ID",
+                            "type": "ReportSuite"
+                          },
+                          "segmentGroups": [],
+                          "subPanels": [
+                            {
+                              "collapsed": false,
+                              "description": "",
+                              "id": "902a174f-11fa-4ac0-879d-d25a49fe85b0",
+                              "isQuickInsightsSubPanel": false,
+                              "linkedSourceId": "834c687a-3acb-4266-820b-a2c250b601fc",
+                              "position": {
+                                "autoSize": true,
+                                "width": 100,
+                                "x": 0,
+                                "y": 0
+                              },
+                              "reportlet": {
+                                "disabledLegends": [],
+                                "dualYAxis": true,
+                                "hasLimit": false,
+                                "hideTitle": false,
+                                "intelligentCaptions": {
+                                  "captions": [],
+                                  "hasLoaded": false,
+                                  "hiddenCaptions": [],
+                                  "isExpanded": false
+                                },
+                                "isConfigVisible": true,
+                                "legendMappings": {
+                                  "entries": []
+                                },
+                                "legendVisible": true,
+                                "lockType": "positions",
+                                "normalized": false,
+                                "numItems": 18,
+                                "showAnnotations": true,
+                                "showControls": true,
+                                "showVizSelectorOnSubPanel": false,
+                                "type": "BarReportlet",
+                                "usePercentage": false,
+                                "useRowBasedPercentages": false
+                              },
+                              "type": "genericSubPanel",
+                              "visible": true,
+                              "visualizationIndex": 1
+                            },
+                            {
+                              "collapsed": false,
+                              "description": "",
+                              "id": "834c687a-3acb-4266-820b-a2c250b601fc",
+                              "isQuickInsightsSubPanel": false,
+                              "linkedSourceId": "",
+                              "position": {
+                                "autoSize": true,
+                                "width": 100,
+                                "x": 0,
+                                "y": 0
+                              },
+                              "reportlet": {
+                                "columnTree": {
+                                  "_computedValues": [],
+                                  "id": "af5570ee-d8e9-4b15-8452-ef05f542441d",
+                                  "name": "",
+                                  "nodes": [
+                                    {
+                                      "_computedValues": [],
+                                      "component": {
+                                        "__entity__": true,
+                                        "__metaData__": {
+                                          "name": "Completed Enquiries"
+                                        },
+                                        "id": "metrics/REPLACE_completed_enquiries",
+                                        "type": "Metric"
+                                      },
+                                      "id": "db5b5fab-8f4d-4e27-9da1-494c73cf256d",
+                                      "name": "Completed Enquiries",
+                                      "nodes": [],
+                                      "visible": true
+                                    },
+                                    {
+                                      "_computedValues": [],
+                                      "component": {
+                                        "__entity__": true,
+                                        "__metaData__": {
+                                          "name": "Accepted Matters"
+                                        },
+                                        "id": "metrics/REPLACE_accepted_matters",
+                                        "type": "Metric"
+                                      },
+                                      "id": "73ab4876-7734-47c1-87fd-e805ec99108d",
+                                      "name": "Accepted Matters",
+                                      "nodes": [],
+                                      "visible": true
+                                    }
+                                  ],
+                                  "visible": true
+                                },
+                                "freeformTable": {
+                                  "breakdowns": [],
+                                  "dimensionSettings": [],
+                                  "pagination": {
+                                    "currentPage": 0,
+                                    "viewBy": 50
+                                  },
+                                  "settings": {
+                                    "breakdownByPosition": false,
+                                    "rowBasedPercentages": false,
+                                    "totalsType": "allVisits"
+                                  },
+                                  "sort": {
+                                    "asc": true,
+                                    "columnId": "",
+                                    "labelColumn": true
+                                  },
+                                  "staticRows": [
+                                    {
+                                      "component": {
+                                        "__entity__": true,
+                                        "__metaData__": {
+                                          "name": "Workplace injury"
+                                        },
+                                        "id": "s_REPLACE_workplace_injury",
+                                        "type": "Segment"
+                                      },
+                                      "dataSettings": {
+                                        "advancedItemLimit": 5,
+                                        "advancedItemSearch": {
+                                          "alwaysExcludedItems": [],
+                                          "operator": "AND",
+                                          "rules": []
+                                        }
+                                      },
+                                      "id": "309d6b79-965e-4a32-9ae4-45508201e2bd"
+                                    },
+                                    {
+                                      "component": {
+                                        "__entity__": true,
+                                        "__metaData__": {
+                                          "name": "Road accident"
+                                        },
+                                        "id": "s_REPLACE_road_accident",
+                                        "type": "Segment"
+                                      },
+                                      "dataSettings": {
+                                        "advancedItemLimit": 5,
+                                        "advancedItemSearch": {
+                                          "alwaysExcludedItems": [],
+                                          "operator": "AND",
+                                          "rules": []
+                                        }
+                                      },
+                                      "id": "79cb9e86-830c-41c2-8dcc-69292f45e678"
+                                    },
+                                    {
+                                      "component": {
+                                        "__entity__": true,
+                                        "__metaData__": {
+                                          "name": "Medical negligence"
+                                        },
+                                        "id": "s_REPLACE_medical_negligence",
+                                        "type": "Segment"
+                                      },
+                                      "dataSettings": {
+                                        "advancedItemLimit": 5,
+                                        "advancedItemSearch": {
+                                          "alwaysExcludedItems": [],
+                                          "operator": "AND",
+                                          "rules": []
+                                        }
+                                      },
+                                      "id": "2fa91425-cb00-4853-9d2c-67eda13ffe79"
+                                    },
+                                    {
+                                      "component": {
+                                        "__entity__": true,
+                                        "__metaData__": {
+                                          "name": "Public liability"
+                                        },
+                                        "id": "s_REPLACE_public_liability",
+                                        "type": "Segment"
+                                      },
+                                      "dataSettings": {
+                                        "advancedItemLimit": 5,
+                                        "advancedItemSearch": {
+                                          "alwaysExcludedItems": [],
+                                          "operator": "AND",
+                                          "rules": []
+                                        }
+                                      },
+                                      "id": "244caf9c-4dab-4481-b253-edc618187993"
+                                    },
+                                    {
+                                      "component": {
+                                        "__entity__": true,
+                                        "__metaData__": {
+                                          "name": "Superannuation & insurance claims"
+                                        },
+                                        "id": "s_REPLACE_superannuation___insurance_claims",
+                                        "type": "Segment"
+                                      },
+                                      "dataSettings": {
+                                        "advancedItemLimit": 5,
+                                        "advancedItemSearch": {
+                                          "alwaysExcludedItems": [],
+                                          "operator": "AND",
+                                          "rules": []
+                                        }
+                                      },
+                                      "id": "e3eff9c0-cf44-4d3f-89e7-d15f17362f25"
+                                    },
+                                    {
+                                      "component": {
+                                        "__entity__": true,
+                                        "__metaData__": {
+                                          "name": "Employment disputes"
+                                        },
+                                        "id": "s_REPLACE_employment_disputes",
+                                        "type": "Segment"
+                                      },
+                                      "dataSettings": {
+                                        "advancedItemLimit": 5,
+                                        "advancedItemSearch": {
+                                          "alwaysExcludedItems": [],
+                                          "operator": "AND",
+                                          "rules": []
+                                        }
+                                      },
+                                      "id": "986e86cb-0ab8-4b67-a26b-7f62b1852f27"
+                                    },
+                                    {
+                                      "component": {
+                                        "__entity__": true,
+                                        "__metaData__": {
+                                          "name": "Class action registrations"
+                                        },
+                                        "id": "s_REPLACE_class_action_registrations",
+                                        "type": "Segment"
+                                      },
+                                      "dataSettings": {
+                                        "advancedItemLimit": 5,
+                                        "advancedItemSearch": {
+                                          "alwaysExcludedItems": [],
+                                          "operator": "AND",
+                                          "rules": []
+                                        }
+                                      },
+                                      "id": "73f778aa-f6fa-4db8-a56a-bd72fb710734"
+                                    },
+                                    {
+                                      "component": {
+                                        "__entity__": true,
+                                        "__metaData__": {
+                                          "name": "Organic search"
+                                        },
+                                        "id": "s_REPLACE_organic_search",
+                                        "type": "Segment"
+                                      },
+                                      "dataSettings": {
+                                        "advancedItemLimit": 5,
+                                        "advancedItemSearch": {
+                                          "alwaysExcludedItems": [],
+                                          "operator": "AND",
+                                          "rules": []
+                                        }
+                                      },
+                                      "id": "a66b0d38-9d95-447e-bd29-9753a7677796"
+                                    },
+                                    {
+                                      "component": {
+                                        "__entity__": true,
+                                        "__metaData__": {
+                                          "name": "AI search & assistants"
+                                        },
+                                        "id": "s_REPLACE_ai_search___assistants",
+                                        "type": "Segment"
+                                      },
+                                      "dataSettings": {
+                                        "advancedItemLimit": 5,
+                                        "advancedItemSearch": {
+                                          "alwaysExcludedItems": [],
+                                          "operator": "AND",
+                                          "rules": []
+                                        }
+                                      },
+                                      "id": "d4ea65d0-03d7-4684-9f85-58a628518867"
+                                    },
+                                    {
+                                      "component": {
+                                        "__entity__": true,
+                                        "__metaData__": {
+                                          "name": "Referral partners & unions"
+                                        },
+                                        "id": "s_REPLACE_referral_partners___unions",
+                                        "type": "Segment"
+                                      },
+                                      "dataSettings": {
+                                        "advancedItemLimit": 5,
+                                        "advancedItemSearch": {
+                                          "alwaysExcludedItems": [],
+                                          "operator": "AND",
+                                          "rules": []
+                                        }
+                                      },
+                                      "id": "09208a65-0f3e-4dd3-902b-938b8743feb6"
+                                    },
+                                    {
+                                      "component": {
+                                        "__entity__": true,
+                                        "__metaData__": {
+                                          "name": "Direct & phone"
+                                        },
+                                        "id": "s_REPLACE_direct___phone",
+                                        "type": "Segment"
+                                      },
+                                      "dataSettings": {
+                                        "advancedItemLimit": 5,
+                                        "advancedItemSearch": {
+                                          "alwaysExcludedItems": [],
+                                          "operator": "AND",
+                                          "rules": []
+                                        }
+                                      },
+                                      "id": "99809225-3def-4a38-a12b-2b8f30b17d0b"
+                                    },
+                                    {
+                                      "component": {
+                                        "__entity__": true,
+                                        "__metaData__": {
+                                          "name": "Mobile"
+                                        },
+                                        "id": "s_REPLACE_mobile",
+                                        "type": "Segment"
+                                      },
+                                      "dataSettings": {
+                                        "advancedItemLimit": 5,
+                                        "advancedItemSearch": {
+                                          "alwaysExcludedItems": [],
+                                          "operator": "AND",
+                                          "rules": []
+                                        }
+                                      },
+                                      "id": "5387f613-76c4-48ae-8732-1cc007b37e14"
+                                    },
+                                    {
+                                      "component": {
+                                        "__entity__": true,
+                                        "__metaData__": {
+                                          "name": "Desktop"
+                                        },
+                                        "id": "s_REPLACE_desktop",
+                                        "type": "Segment"
+                                      },
+                                      "dataSettings": {
+                                        "advancedItemLimit": 5,
+                                        "advancedItemSearch": {
+                                          "alwaysExcludedItems": [],
+                                          "operator": "AND",
+                                          "rules": []
+                                        }
+                                      },
+                                      "id": "320094ea-d7a9-4ded-9749-1e2370c6a5b8"
+                                    },
+                                    {
+                                      "component": {
+                                        "__entity__": true,
+                                        "__metaData__": {
+                                          "name": "Tablet"
+                                        },
+                                        "id": "s_REPLACE_tablet",
+                                        "type": "Segment"
+                                      },
+                                      "dataSettings": {
+                                        "advancedItemLimit": 5,
+                                        "advancedItemSearch": {
+                                          "alwaysExcludedItems": [],
+                                          "operator": "AND",
+                                          "rules": []
+                                        }
+                                      },
+                                      "id": "4b4d8474-a3ea-484d-bbd0-334684e55160"
+                                    },
+                                    {
+                                      "component": {
+                                        "__entity__": true,
+                                        "__metaData__": {
+                                          "name": "Victoria"
+                                        },
+                                        "id": "s_REPLACE_victoria",
+                                        "type": "Segment"
+                                      },
+                                      "dataSettings": {
+                                        "advancedItemLimit": 5,
+                                        "advancedItemSearch": {
+                                          "alwaysExcludedItems": [],
+                                          "operator": "AND",
+                                          "rules": []
+                                        }
+                                      },
+                                      "id": "15c1d2df-a996-4aef-812d-0ea67ff12229"
+                                    },
+                                    {
+                                      "component": {
+                                        "__entity__": true,
+                                        "__metaData__": {
+                                          "name": "New South Wales"
+                                        },
+                                        "id": "s_REPLACE_new_south_wales",
+                                        "type": "Segment"
+                                      },
+                                      "dataSettings": {
+                                        "advancedItemLimit": 5,
+                                        "advancedItemSearch": {
+                                          "alwaysExcludedItems": [],
+                                          "operator": "AND",
+                                          "rules": []
+                                        }
+                                      },
+                                      "id": "6822a6b2-4735-4f1c-a7a1-149075139237"
+                                    },
+                                    {
+                                      "component": {
+                                        "__entity__": true,
+                                        "__metaData__": {
+                                          "name": "Queensland"
+                                        },
+                                        "id": "s_REPLACE_queensland",
+                                        "type": "Segment"
+                                      },
+                                      "dataSettings": {
+                                        "advancedItemLimit": 5,
+                                        "advancedItemSearch": {
+                                          "alwaysExcludedItems": [],
+                                          "operator": "AND",
+                                          "rules": []
+                                        }
+                                      },
+                                      "id": "ee82ec3f-fee5-45b2-8d1f-e1daff666589"
+                                    },
+                                    {
+                                      "component": {
+                                        "__entity__": true,
+                                        "__metaData__": {
+                                          "name": "Other states & territories"
+                                        },
+                                        "id": "s_REPLACE_other_states___territories",
+                                        "type": "Segment"
+                                      },
+                                      "dataSettings": {
+                                        "advancedItemLimit": 5,
+                                        "advancedItemSearch": {
+                                          "alwaysExcludedItems": [],
+                                          "operator": "AND",
+                                          "rules": []
+                                        }
+                                      },
+                                      "id": "4105cca7-b533-42fc-954c-d2aad7185dda"
+                                    }
+                                  ],
+                                  "statistics": {
+                                    "functions": [],
+                                    "ignoreZeros": true
+                                  }
+                                },
+                                "hideTitle": false,
+                                "isConfigVisible": true,
+                                "isReadOnly": false,
+                                "showAnnotations": true,
+                                "showControls": true,
+                                "type": "FreeformReportlet"
+                              },
+                              "type": "genericSubPanel",
+                              "visible": true,
+                              "visualizationIndex": 2
+                            }
+                          ],
+                          "type": "panel"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                "description": "Completed Enquiries with Accepted Matters overlaid, per saved segment",
+                "name": "Completed Enquiries & Accepted Matters by Segment — Maurice Blackburn",
+                "rsid": "dv_REPLACE_WITH_MB_ENQUIRY_FUNNEL_DATA_VIEW_ID",
+                "type": "project"
+              },
+              "type": "open_in_cja_workspace"
+            },
+            "component": "CjaVisualization",
+            "id": "root",
+            "spec": {
+              "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+              "config": {
+                "legend": {
+                  "orient": "top"
+                }
+              },
+              "height": 380,
+              "padding": {
+                "left": 10,
+                "top": 10,
+                "right": 150,
+                "bottom": 10
+              },
+              "data": {
+                "values": [
+                  {
+                    "group": "Life-event journey",
+                    "segment": "Workplace injury",
+                    "enquiries": 7900,
+                    "matters": 1580,
+                    "starts": 14800,
+                    "conv": 20.0
+                  },
+                  {
+                    "group": "Life-event journey",
+                    "segment": "Road accident",
+                    "enquiries": 5300,
+                    "matters": 1060,
+                    "starts": 10200,
+                    "conv": 20.0
+                  },
+                  {
+                    "group": "Life-event journey",
+                    "segment": "Medical negligence",
+                    "enquiries": 2600,
+                    "matters": 390,
+                    "starts": 6000,
+                    "conv": 15.0
+                  },
+                  {
+                    "group": "Life-event journey",
+                    "segment": "Public liability",
+                    "enquiries": 2100,
+                    "matters": 378,
+                    "starts": 4600,
+                    "conv": 18.0
+                  },
+                  {
+                    "group": "Life-event journey",
+                    "segment": "Superannuation & insurance claims",
+                    "enquiries": 2000,
+                    "matters": 400,
+                    "starts": 4500,
+                    "conv": 20.0
+                  },
+                  {
+                    "group": "Life-event journey",
+                    "segment": "Employment disputes",
+                    "enquiries": 2400,
+                    "matters": 432,
+                    "starts": 4900,
+                    "conv": 18.0
+                  },
+                  {
+                    "group": "Life-event journey",
+                    "segment": "Class action registrations",
+                    "enquiries": 1700,
+                    "matters": 560,
+                    "starts": 3000,
+                    "conv": 32.9
+                  },
+                  {
+                    "group": "Enquiry channel",
+                    "segment": "Organic search",
+                    "enquiries": 9600,
+                    "matters": 1850,
+                    "starts": 19800,
+                    "conv": 19.3
+                  },
+                  {
+                    "group": "Enquiry channel",
+                    "segment": "AI search & assistants",
+                    "enquiries": 1900,
+                    "matters": 440,
+                    "starts": 3600,
+                    "conv": 23.2
+                  },
+                  {
+                    "group": "Enquiry channel",
+                    "segment": "Referral partners & unions",
+                    "enquiries": 4800,
+                    "matters": 1250,
+                    "starts": 7800,
+                    "conv": 26.0
+                  },
+                  {
+                    "group": "Enquiry channel",
+                    "segment": "Direct & phone",
+                    "enquiries": 7700,
+                    "matters": 1260,
+                    "starts": 16800,
+                    "conv": 16.4
+                  },
+                  {
+                    "group": "Device",
+                    "segment": "Mobile",
+                    "enquiries": 13000,
+                    "matters": 2350,
+                    "starts": 29760,
+                    "conv": 18.1
+                  },
+                  {
+                    "group": "Device",
+                    "segment": "Desktop",
+                    "enquiries": 8900,
+                    "matters": 2000,
+                    "starts": 14400,
+                    "conv": 22.5
+                  },
+                  {
+                    "group": "Device",
+                    "segment": "Tablet",
+                    "enquiries": 2100,
+                    "matters": 450,
+                    "starts": 3840,
+                    "conv": 21.4
+                  },
+                  {
+                    "group": "Jurisdiction",
+                    "segment": "Victoria",
+                    "enquiries": 8400,
+                    "matters": 1750,
+                    "starts": 16700,
+                    "conv": 20.8
+                  },
+                  {
+                    "group": "Jurisdiction",
+                    "segment": "New South Wales",
+                    "enquiries": 7200,
+                    "matters": 1450,
+                    "starts": 14300,
+                    "conv": 20.1
+                  },
+                  {
+                    "group": "Jurisdiction",
+                    "segment": "Queensland",
+                    "enquiries": 4300,
+                    "matters": 850,
+                    "starts": 8700,
+                    "conv": 19.8
+                  },
+                  {
+                    "group": "Jurisdiction",
+                    "segment": "Other states & territories",
+                    "enquiries": 4100,
+                    "matters": 750,
+                    "starts": 8300,
+                    "conv": 18.3
+                  }
+                ]
+              },
+              "encoding": {
+                "x": {
+                  "axis": {
+                    "labelAngle": -45,
+                    "labelLimit": 260,
+                    "labelOverlap": false,
+                    "labelFontSize": 11,
+                    "labelPadding": 6
+                  },
+                  "field": "segment",
+                  "sort": [
+                    "Workplace injury",
+                    "Road accident",
+                    "Medical negligence",
+                    "Public liability",
+                    "Superannuation & insurance claims",
+                    "Employment disputes",
+                    "Class action registrations",
+                    "Organic search",
+                    "AI search & assistants",
+                    "Referral partners & unions",
+                    "Direct & phone",
+                    "Mobile",
+                    "Desktop",
+                    "Tablet",
+                    "Victoria",
+                    "New South Wales",
+                    "Queensland",
+                    "Other states & territories"
+                  ],
+                  "title": "Segment",
+                  "type": "nominal"
+                }
+              },
+              "layer": [
+                {
+                  "encoding": {
+                    "color": {
+                      "field": "group",
+                      "sort": [
+                        "Life-event journey",
+                        "Enquiry channel",
+                        "Device",
+                        "Jurisdiction"
+                      ],
+                      "title": "Segment family",
+                      "type": "nominal"
+                    },
+                    "tooltip": [
+                      {
+                        "field": "segment",
+                        "title": "Segment"
+                      },
+                      {
+                        "field": "group",
+                        "title": "Family"
+                      },
+                      {
+                        "field": "starts",
+                        "title": "Enquiry starts",
+                        "format": ","
+                      },
+                      {
+                        "field": "enquiries",
+                        "title": "Completed Enquiries",
+                        "format": ","
+                      },
+                      {
+                        "field": "matters",
+                        "title": "Accepted Matters",
+                        "format": ","
+                      },
+                      {
+                        "field": "conv",
+                        "title": "Enquiry to accepted matter (%)",
+                        "format": ".1f"
+                      }
+                    ],
+                    "y": {
+                      "axis": {
+                        "format": "~s"
+                      },
+                      "field": "enquiries",
+                      "title": "Completed Enquiries",
+                      "type": "quantitative"
+                    }
+                  },
+                  "mark": {
+                    "opacity": 0.85,
+                    "type": "bar"
+                  }
+                },
+                {
+                  "encoding": {
+                    "tooltip": [
+                      {
+                        "field": "segment",
+                        "title": "Segment"
+                      },
+                      {
+                        "field": "matters",
+                        "title": "Accepted Matters",
+                        "format": ","
+                      },
+                      {
+                        "field": "enquiries",
+                        "title": "Completed Enquiries",
+                        "format": ","
+                      }
+                    ],
+                    "y": {
+                      "axis": {
+                        "format": "~s",
+                        "titleColor": "#222222"
+                      },
+                      "field": "matters",
+                      "title": "Accepted Matters — line",
+                      "type": "quantitative"
+                    }
+                  },
+                  "mark": {
+                    "color": "#222222",
+                    "point": {
+                      "color": "#222222",
+                      "filled": true,
+                      "size": 50
+                    },
+                    "strokeWidth": 2,
+                    "type": "line"
+                  }
+                }
+              ],
+              "resolve": {
+                "scale": {
+                  "y": "independent"
+                }
+              }
+            },
+            "title": "Completed Enquiries & Accepted Matters by Segment (Dec 2025 – Nov 2026)"
+          }
+        ],
+        "data_model": {
+          "projectBody": {
+            "definition": {
+              "aiAssisted": 0,
+              "countRepeatInstances": true,
+              "creationSource": "analyze-in-cja",
+              "currentWorkspaceIndex": 0,
+              "showAnnotations": true,
+              "version": "106",
+              "viewDensity": "expanded",
+              "workspaces": [
+                {
+                  "id": "1b98fbe4-6680-4a11-9ba1-192ec42b7170",
+                  "name": "",
+                  "panels": [
+                    {
+                      "collapsed": false,
+                      "dataView": {
+                        "__entity__": true,
+                        "__metaData__": {
+                          "name": "Maurice Blackburn - Enquiry & Matter Funnel",
+                          "rsid": "dv_REPLACE_WITH_MB_ENQUIRY_FUNNEL_DATA_VIEW_ID"
+                        },
+                        "id": "dv_REPLACE_WITH_MB_ENQUIRY_FUNNEL_DATA_VIEW_ID",
+                        "type": "ReportSuite"
+                      },
+                      "dateRange": {
+                        "__entity__": true,
+                        "__metaData__": {
+                          "definition": "tm-12m/tm",
+                          "name": "Last 12 full months"
+                        },
+                        "type": "DateRange"
+                      },
+                      "datesAreRelativeToPanel": false,
+                      "description": "",
+                      "id": "111b8aaa-62f2-4d1a-8a78-9cb3d8b9b45c",
+                      "name": "Completed Enquiries & Accepted Matters by Segment (last 12 full months)",
+                      "position": {
+                        "autoSize": true,
+                        "width": 100,
+                        "x": 0,
+                        "y": 0
+                      },
+                      "reportSuite": {
+                        "__entity__": true,
+                        "__metaData__": {
+                          "name": "Maurice Blackburn - Enquiry & Matter Funnel",
+                          "rsid": "dv_REPLACE_WITH_MB_ENQUIRY_FUNNEL_DATA_VIEW_ID"
+                        },
+                        "id": "dv_REPLACE_WITH_MB_ENQUIRY_FUNNEL_DATA_VIEW_ID",
+                        "type": "ReportSuite"
+                      },
+                      "segmentGroups": [],
+                      "subPanels": [
+                        {
+                          "collapsed": false,
+                          "description": "",
+                          "id": "902a174f-11fa-4ac0-879d-d25a49fe85b0",
+                          "isQuickInsightsSubPanel": false,
+                          "linkedSourceId": "834c687a-3acb-4266-820b-a2c250b601fc",
+                          "position": {
+                            "autoSize": true,
+                            "width": 100,
+                            "x": 0,
+                            "y": 0
+                          },
+                          "reportlet": {
+                            "disabledLegends": [],
+                            "dualYAxis": true,
+                            "hasLimit": false,
+                            "hideTitle": false,
+                            "intelligentCaptions": {
+                              "captions": [],
+                              "hasLoaded": false,
+                              "hiddenCaptions": [],
+                              "isExpanded": false
+                            },
+                            "isConfigVisible": true,
+                            "legendMappings": {
+                              "entries": []
+                            },
+                            "legendVisible": true,
+                            "lockType": "positions",
+                            "normalized": false,
+                            "numItems": 18,
+                            "showAnnotations": true,
+                            "showControls": true,
+                            "showVizSelectorOnSubPanel": false,
+                            "type": "BarReportlet",
+                            "usePercentage": false,
+                            "useRowBasedPercentages": false
+                          },
+                          "type": "genericSubPanel",
+                          "visible": true,
+                          "visualizationIndex": 1
+                        },
+                        {
+                          "collapsed": false,
+                          "description": "",
+                          "id": "834c687a-3acb-4266-820b-a2c250b601fc",
+                          "isQuickInsightsSubPanel": false,
+                          "linkedSourceId": "",
+                          "position": {
+                            "autoSize": true,
+                            "width": 100,
+                            "x": 0,
+                            "y": 0
+                          },
+                          "reportlet": {
+                            "columnTree": {
+                              "_computedValues": [],
+                              "id": "af5570ee-d8e9-4b15-8452-ef05f542441d",
+                              "name": "",
+                              "nodes": [
+                                {
+                                  "_computedValues": [],
+                                  "component": {
+                                    "__entity__": true,
+                                    "__metaData__": {
+                                      "name": "Completed Enquiries"
+                                    },
+                                    "id": "metrics/REPLACE_completed_enquiries",
+                                    "type": "Metric"
+                                  },
+                                  "id": "db5b5fab-8f4d-4e27-9da1-494c73cf256d",
+                                  "name": "Completed Enquiries",
+                                  "nodes": [],
+                                  "visible": true
+                                },
+                                {
+                                  "_computedValues": [],
+                                  "component": {
+                                    "__entity__": true,
+                                    "__metaData__": {
+                                      "name": "Accepted Matters"
+                                    },
+                                    "id": "metrics/REPLACE_accepted_matters",
+                                    "type": "Metric"
+                                  },
+                                  "id": "73ab4876-7734-47c1-87fd-e805ec99108d",
+                                  "name": "Accepted Matters",
+                                  "nodes": [],
+                                  "visible": true
+                                }
+                              ],
+                              "visible": true
+                            },
+                            "freeformTable": {
+                              "breakdowns": [],
+                              "dimensionSettings": [],
+                              "pagination": {
+                                "currentPage": 0,
+                                "viewBy": 50
+                              },
+                              "settings": {
+                                "breakdownByPosition": false,
+                                "rowBasedPercentages": false,
+                                "totalsType": "allVisits"
+                              },
+                              "sort": {
+                                "asc": true,
+                                "columnId": "",
+                                "labelColumn": true
+                              },
+                              "staticRows": [
+                                {
+                                  "component": {
+                                    "__entity__": true,
+                                    "__metaData__": {
+                                      "name": "Workplace injury"
+                                    },
+                                    "id": "s_REPLACE_workplace_injury",
+                                    "type": "Segment"
+                                  },
+                                  "dataSettings": {
+                                    "advancedItemLimit": 5,
+                                    "advancedItemSearch": {
+                                      "alwaysExcludedItems": [],
+                                      "operator": "AND",
+                                      "rules": []
+                                    }
+                                  },
+                                  "id": "309d6b79-965e-4a32-9ae4-45508201e2bd"
+                                },
+                                {
+                                  "component": {
+                                    "__entity__": true,
+                                    "__metaData__": {
+                                      "name": "Road accident"
+                                    },
+                                    "id": "s_REPLACE_road_accident",
+                                    "type": "Segment"
+                                  },
+                                  "dataSettings": {
+                                    "advancedItemLimit": 5,
+                                    "advancedItemSearch": {
+                                      "alwaysExcludedItems": [],
+                                      "operator": "AND",
+                                      "rules": []
+                                    }
+                                  },
+                                  "id": "79cb9e86-830c-41c2-8dcc-69292f45e678"
+                                },
+                                {
+                                  "component": {
+                                    "__entity__": true,
+                                    "__metaData__": {
+                                      "name": "Medical negligence"
+                                    },
+                                    "id": "s_REPLACE_medical_negligence",
+                                    "type": "Segment"
+                                  },
+                                  "dataSettings": {
+                                    "advancedItemLimit": 5,
+                                    "advancedItemSearch": {
+                                      "alwaysExcludedItems": [],
+                                      "operator": "AND",
+                                      "rules": []
+                                    }
+                                  },
+                                  "id": "2fa91425-cb00-4853-9d2c-67eda13ffe79"
+                                },
+                                {
+                                  "component": {
+                                    "__entity__": true,
+                                    "__metaData__": {
+                                      "name": "Public liability"
+                                    },
+                                    "id": "s_REPLACE_public_liability",
+                                    "type": "Segment"
+                                  },
+                                  "dataSettings": {
+                                    "advancedItemLimit": 5,
+                                    "advancedItemSearch": {
+                                      "alwaysExcludedItems": [],
+                                      "operator": "AND",
+                                      "rules": []
+                                    }
+                                  },
+                                  "id": "244caf9c-4dab-4481-b253-edc618187993"
+                                },
+                                {
+                                  "component": {
+                                    "__entity__": true,
+                                    "__metaData__": {
+                                      "name": "Superannuation & insurance claims"
+                                    },
+                                    "id": "s_REPLACE_superannuation___insurance_claims",
+                                    "type": "Segment"
+                                  },
+                                  "dataSettings": {
+                                    "advancedItemLimit": 5,
+                                    "advancedItemSearch": {
+                                      "alwaysExcludedItems": [],
+                                      "operator": "AND",
+                                      "rules": []
+                                    }
+                                  },
+                                  "id": "e3eff9c0-cf44-4d3f-89e7-d15f17362f25"
+                                },
+                                {
+                                  "component": {
+                                    "__entity__": true,
+                                    "__metaData__": {
+                                      "name": "Employment disputes"
+                                    },
+                                    "id": "s_REPLACE_employment_disputes",
+                                    "type": "Segment"
+                                  },
+                                  "dataSettings": {
+                                    "advancedItemLimit": 5,
+                                    "advancedItemSearch": {
+                                      "alwaysExcludedItems": [],
+                                      "operator": "AND",
+                                      "rules": []
+                                    }
+                                  },
+                                  "id": "986e86cb-0ab8-4b67-a26b-7f62b1852f27"
+                                },
+                                {
+                                  "component": {
+                                    "__entity__": true,
+                                    "__metaData__": {
+                                      "name": "Class action registrations"
+                                    },
+                                    "id": "s_REPLACE_class_action_registrations",
+                                    "type": "Segment"
+                                  },
+                                  "dataSettings": {
+                                    "advancedItemLimit": 5,
+                                    "advancedItemSearch": {
+                                      "alwaysExcludedItems": [],
+                                      "operator": "AND",
+                                      "rules": []
+                                    }
+                                  },
+                                  "id": "73f778aa-f6fa-4db8-a56a-bd72fb710734"
+                                },
+                                {
+                                  "component": {
+                                    "__entity__": true,
+                                    "__metaData__": {
+                                      "name": "Organic search"
+                                    },
+                                    "id": "s_REPLACE_organic_search",
+                                    "type": "Segment"
+                                  },
+                                  "dataSettings": {
+                                    "advancedItemLimit": 5,
+                                    "advancedItemSearch": {
+                                      "alwaysExcludedItems": [],
+                                      "operator": "AND",
+                                      "rules": []
+                                    }
+                                  },
+                                  "id": "a66b0d38-9d95-447e-bd29-9753a7677796"
+                                },
+                                {
+                                  "component": {
+                                    "__entity__": true,
+                                    "__metaData__": {
+                                      "name": "AI search & assistants"
+                                    },
+                                    "id": "s_REPLACE_ai_search___assistants",
+                                    "type": "Segment"
+                                  },
+                                  "dataSettings": {
+                                    "advancedItemLimit": 5,
+                                    "advancedItemSearch": {
+                                      "alwaysExcludedItems": [],
+                                      "operator": "AND",
+                                      "rules": []
+                                    }
+                                  },
+                                  "id": "d4ea65d0-03d7-4684-9f85-58a628518867"
+                                },
+                                {
+                                  "component": {
+                                    "__entity__": true,
+                                    "__metaData__": {
+                                      "name": "Referral partners & unions"
+                                    },
+                                    "id": "s_REPLACE_referral_partners___unions",
+                                    "type": "Segment"
+                                  },
+                                  "dataSettings": {
+                                    "advancedItemLimit": 5,
+                                    "advancedItemSearch": {
+                                      "alwaysExcludedItems": [],
+                                      "operator": "AND",
+                                      "rules": []
+                                    }
+                                  },
+                                  "id": "09208a65-0f3e-4dd3-902b-938b8743feb6"
+                                },
+                                {
+                                  "component": {
+                                    "__entity__": true,
+                                    "__metaData__": {
+                                      "name": "Direct & phone"
+                                    },
+                                    "id": "s_REPLACE_direct___phone",
+                                    "type": "Segment"
+                                  },
+                                  "dataSettings": {
+                                    "advancedItemLimit": 5,
+                                    "advancedItemSearch": {
+                                      "alwaysExcludedItems": [],
+                                      "operator": "AND",
+                                      "rules": []
+                                    }
+                                  },
+                                  "id": "99809225-3def-4a38-a12b-2b8f30b17d0b"
+                                },
+                                {
+                                  "component": {
+                                    "__entity__": true,
+                                    "__metaData__": {
+                                      "name": "Mobile"
+                                    },
+                                    "id": "s_REPLACE_mobile",
+                                    "type": "Segment"
+                                  },
+                                  "dataSettings": {
+                                    "advancedItemLimit": 5,
+                                    "advancedItemSearch": {
+                                      "alwaysExcludedItems": [],
+                                      "operator": "AND",
+                                      "rules": []
+                                    }
+                                  },
+                                  "id": "5387f613-76c4-48ae-8732-1cc007b37e14"
+                                },
+                                {
+                                  "component": {
+                                    "__entity__": true,
+                                    "__metaData__": {
+                                      "name": "Desktop"
+                                    },
+                                    "id": "s_REPLACE_desktop",
+                                    "type": "Segment"
+                                  },
+                                  "dataSettings": {
+                                    "advancedItemLimit": 5,
+                                    "advancedItemSearch": {
+                                      "alwaysExcludedItems": [],
+                                      "operator": "AND",
+                                      "rules": []
+                                    }
+                                  },
+                                  "id": "320094ea-d7a9-4ded-9749-1e2370c6a5b8"
+                                },
+                                {
+                                  "component": {
+                                    "__entity__": true,
+                                    "__metaData__": {
+                                      "name": "Tablet"
+                                    },
+                                    "id": "s_REPLACE_tablet",
+                                    "type": "Segment"
+                                  },
+                                  "dataSettings": {
+                                    "advancedItemLimit": 5,
+                                    "advancedItemSearch": {
+                                      "alwaysExcludedItems": [],
+                                      "operator": "AND",
+                                      "rules": []
+                                    }
+                                  },
+                                  "id": "4b4d8474-a3ea-484d-bbd0-334684e55160"
+                                },
+                                {
+                                  "component": {
+                                    "__entity__": true,
+                                    "__metaData__": {
+                                      "name": "Victoria"
+                                    },
+                                    "id": "s_REPLACE_victoria",
+                                    "type": "Segment"
+                                  },
+                                  "dataSettings": {
+                                    "advancedItemLimit": 5,
+                                    "advancedItemSearch": {
+                                      "alwaysExcludedItems": [],
+                                      "operator": "AND",
+                                      "rules": []
+                                    }
+                                  },
+                                  "id": "15c1d2df-a996-4aef-812d-0ea67ff12229"
+                                },
+                                {
+                                  "component": {
+                                    "__entity__": true,
+                                    "__metaData__": {
+                                      "name": "New South Wales"
+                                    },
+                                    "id": "s_REPLACE_new_south_wales",
+                                    "type": "Segment"
+                                  },
+                                  "dataSettings": {
+                                    "advancedItemLimit": 5,
+                                    "advancedItemSearch": {
+                                      "alwaysExcludedItems": [],
+                                      "operator": "AND",
+                                      "rules": []
+                                    }
+                                  },
+                                  "id": "6822a6b2-4735-4f1c-a7a1-149075139237"
+                                },
+                                {
+                                  "component": {
+                                    "__entity__": true,
+                                    "__metaData__": {
+                                      "name": "Queensland"
+                                    },
+                                    "id": "s_REPLACE_queensland",
+                                    "type": "Segment"
+                                  },
+                                  "dataSettings": {
+                                    "advancedItemLimit": 5,
+                                    "advancedItemSearch": {
+                                      "alwaysExcludedItems": [],
+                                      "operator": "AND",
+                                      "rules": []
+                                    }
+                                  },
+                                  "id": "ee82ec3f-fee5-45b2-8d1f-e1daff666589"
+                                },
+                                {
+                                  "component": {
+                                    "__entity__": true,
+                                    "__metaData__": {
+                                      "name": "Other states & territories"
+                                    },
+                                    "id": "s_REPLACE_other_states___territories",
+                                    "type": "Segment"
+                                  },
+                                  "dataSettings": {
+                                    "advancedItemLimit": 5,
+                                    "advancedItemSearch": {
+                                      "alwaysExcludedItems": [],
+                                      "operator": "AND",
+                                      "rules": []
+                                    }
+                                  },
+                                  "id": "4105cca7-b533-42fc-954c-d2aad7185dda"
+                                }
+                              ],
+                              "statistics": {
+                                "functions": [],
+                                "ignoreZeros": true
+                              }
+                            },
+                            "hideTitle": false,
+                            "isConfigVisible": true,
+                            "isReadOnly": false,
+                            "showAnnotations": true,
+                            "showControls": true,
+                            "type": "FreeformReportlet"
+                          },
+                          "type": "genericSubPanel",
+                          "visible": true,
+                          "visualizationIndex": 2
+                        }
+                      ],
+                      "type": "panel"
+                    }
+                  ]
+                }
+              ]
+            },
+            "description": "Completed Enquiries with Accepted Matters overlaid, per saved segment",
+            "dataId": "dv_REPLACE_WITH_MB_ENQUIRY_FUNNEL_DATA_VIEW_ID",
+            "rsid": "dv_REPLACE_WITH_MB_ENQUIRY_FUNNEL_DATA_VIEW_ID",
+            "type": "project",
+            "name": "Completed Enquiries & Accepted Matters by Segment — Maurice Blackburn"
+          }
+        }
+      }
+    },
+    {
+      "visualization_id": 2,
+      "title": "The Enquiry Funnel at a Glance: Last 12 Months",
+      "alt": "The Enquiry Funnel at a Glance: Last 12 Months",
+      "surface": {
+        "catalog_id": "{{component_catalog_url}}",
+        "components": [
+          {
+            "children": [
+              "k1",
+              "k2",
+              "k3",
+              "k4"
+            ],
+            "component": "Row",
+            "id": "root",
+            "title": "The Enquiry Funnel at a Glance (Last 12 Full Months)"
+          },
+          {
+            "component": "MetricCard",
+            "id": "k1",
+            "label": "Completed enquiries (K)",
+            "value": {
+              "args": {
+                "decimals": 1,
+                "value": 24.0
+              },
+              "call": "formatNumber"
+            }
+          },
+          {
+            "component": "MetricCard",
+            "id": "k2",
+            "label": "Enquiry starts (K)",
+            "value": {
+              "args": {
+                "decimals": 1,
+                "value": 48.0
+              },
+              "call": "formatNumber"
+            }
+          },
+          {
+            "component": "MetricCard",
+            "id": "k3",
+            "label": "Accepted matters per 100 completed enquiries",
+            "value": {
+              "args": {
+                "decimals": 0,
+                "value": 20
+              },
+              "call": "formatNumber"
+            }
+          },
+          {
+            "component": "MetricCard",
+            "id": "k4",
+            "label": "Enquiry starts abandoned before completion (%)",
+            "value": {
+              "args": {
+                "decimals": 0,
+                "value": 50
+              },
+              "call": "formatNumber"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "visualization_id": 3,
+      "title": "Segment Detail: Enquiries, Abandonment and Accepted Matters",
+      "alt": "Segment Detail: Enquiries, Abandonment and Accepted Matters",
+      "surface": {
+        "catalog_id": "{{component_catalog_url}}",
+        "components": [
+          {
+            "allowsCsvExport": true,
+            "columns": [
+              {
+                "id": "segment",
+                "isRowHeader": true,
+                "name": "Segment"
+              },
+              {
+                "id": "group",
+                "name": "Family"
+              },
+              {
+                "id": "starts",
+                "name": "Enquiry starts"
+              },
+              {
+                "id": "enquiries",
+                "name": "Completed enquiries"
+              },
+              {
+                "id": "matters",
+                "name": "Accepted matters"
+              },
+              {
+                "id": "abandon",
+                "name": "Form abandonment (%)"
+              },
+              {
+                "id": "conv",
+                "name": "Enquiry to accepted matter (%)"
+              },
+              {
+                "id": "share",
+                "name": "Share of completed enquiries (%)"
+              }
+            ],
+            "component": "TableView",
+            "id": "root",
+            "items": {
+              "path": "/rows"
+            },
+            "title": "Segment Detail — Enquiries, Abandonment and Accepted Matters"
+          }
+        ],
+        "data_model": {
+          "rows": [
+            {
+              "segment": "Workplace injury",
+              "group": "Life-event journey",
+              "starts": 14800,
+              "enquiries": 7900,
+              "matters": 1580,
+              "abandon": 46.6,
+              "conv": 20.0,
+              "share": 32.9,
+              "id": "r0"
+            },
+            {
+              "segment": "Road accident",
+              "group": "Life-event journey",
+              "starts": 10200,
+              "enquiries": 5300,
+              "matters": 1060,
+              "abandon": 48.0,
+              "conv": 20.0,
+              "share": 22.1,
+              "id": "r1"
+            },
+            {
+              "segment": "Medical negligence",
+              "group": "Life-event journey",
+              "starts": 6000,
+              "enquiries": 2600,
+              "matters": 390,
+              "abandon": 56.7,
+              "conv": 15.0,
+              "share": 10.8,
+              "id": "r2"
+            },
+            {
+              "segment": "Public liability",
+              "group": "Life-event journey",
+              "starts": 4600,
+              "enquiries": 2100,
+              "matters": 378,
+              "abandon": 54.3,
+              "conv": 18.0,
+              "share": 8.8,
+              "id": "r3"
+            },
+            {
+              "segment": "Superannuation & insurance claims",
+              "group": "Life-event journey",
+              "starts": 4500,
+              "enquiries": 2000,
+              "matters": 400,
+              "abandon": 55.6,
+              "conv": 20.0,
+              "share": 8.3,
+              "id": "r4"
+            },
+            {
+              "segment": "Employment disputes",
+              "group": "Life-event journey",
+              "starts": 4900,
+              "enquiries": 2400,
+              "matters": 432,
+              "abandon": 51.0,
+              "conv": 18.0,
+              "share": 10.0,
+              "id": "r5"
+            },
+            {
+              "segment": "Class action registrations",
+              "group": "Life-event journey",
+              "starts": 3000,
+              "enquiries": 1700,
+              "matters": 560,
+              "abandon": 43.3,
+              "conv": 32.9,
+              "share": 7.1,
+              "id": "r6"
+            },
+            {
+              "segment": "Organic search",
+              "group": "Enquiry channel",
+              "starts": 19800,
+              "enquiries": 9600,
+              "matters": 1850,
+              "abandon": 51.5,
+              "conv": 19.3,
+              "share": 40.0,
+              "id": "r7"
+            },
+            {
+              "segment": "AI search & assistants",
+              "group": "Enquiry channel",
+              "starts": 3600,
+              "enquiries": 1900,
+              "matters": 440,
+              "abandon": 47.2,
+              "conv": 23.2,
+              "share": 7.9,
+              "id": "r8"
+            },
+            {
+              "segment": "Referral partners & unions",
+              "group": "Enquiry channel",
+              "starts": 7800,
+              "enquiries": 4800,
+              "matters": 1250,
+              "abandon": 38.5,
+              "conv": 26.0,
+              "share": 20.0,
+              "id": "r9"
+            },
+            {
+              "segment": "Direct & phone",
+              "group": "Enquiry channel",
+              "starts": 16800,
+              "enquiries": 7700,
+              "matters": 1260,
+              "abandon": 54.2,
+              "conv": 16.4,
+              "share": 32.1,
+              "id": "r10"
+            },
+            {
+              "segment": "Mobile",
+              "group": "Device",
+              "starts": 29760,
+              "enquiries": 13000,
+              "matters": 2350,
+              "abandon": 56.3,
+              "conv": 18.1,
+              "share": 54.2,
+              "id": "r11"
+            },
+            {
+              "segment": "Desktop",
+              "group": "Device",
+              "starts": 14400,
+              "enquiries": 8900,
+              "matters": 2000,
+              "abandon": 38.2,
+              "conv": 22.5,
+              "share": 37.1,
+              "id": "r12"
+            },
+            {
+              "segment": "Tablet",
+              "group": "Device",
+              "starts": 3840,
+              "enquiries": 2100,
+              "matters": 450,
+              "abandon": 45.3,
+              "conv": 21.4,
+              "share": 8.8,
+              "id": "r13"
+            },
+            {
+              "segment": "Victoria",
+              "group": "Jurisdiction",
+              "starts": 16700,
+              "enquiries": 8400,
+              "matters": 1750,
+              "abandon": 49.7,
+              "conv": 20.8,
+              "share": 35.0,
+              "id": "r14"
+            },
+            {
+              "segment": "New South Wales",
+              "group": "Jurisdiction",
+              "starts": 14300,
+              "enquiries": 7200,
+              "matters": 1450,
+              "abandon": 49.7,
+              "conv": 20.1,
+              "share": 30.0,
+              "id": "r15"
+            },
+            {
+              "segment": "Queensland",
+              "group": "Jurisdiction",
+              "starts": 8700,
+              "enquiries": 4300,
+              "matters": 850,
+              "abandon": 50.6,
+              "conv": 19.8,
+              "share": 17.9,
+              "id": "r16"
+            },
+            {
+              "segment": "Other states & territories",
+              "group": "Jurisdiction",
+              "starts": 8300,
+              "enquiries": 4100,
+              "matters": 750,
+              "abandon": 50.6,
+              "conv": 18.3,
+              "share": 17.1,
+              "id": "r17"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "visualization_id": 4,
+      "title": "Completed Enquiries vs Accepted Matters by Time to First Response",
+      "alt": "Completed Enquiries vs Accepted Matters by Time to First Response",
+      "surface": {
+        "catalog_id": "{{component_catalog_url}}",
+        "components": [
+          {
+            "action": {
+              "payload": {
+                "dataId": "dv_REPLACE_WITH_MB_ENQUIRY_FUNNEL_DATA_VIEW_ID",
+                "definition": {
+                  "aiAssisted": 0,
+                  "countRepeatInstances": true,
+                  "creationSource": "analyze-in-cja",
+                  "currentWorkspaceIndex": 0,
+                  "showAnnotations": true,
+                  "version": "106",
+                  "viewDensity": "expanded",
+                  "workspaces": [
+                    {
+                      "id": "b4ff00ae-3f13-47de-a274-ea181e34b3f1",
+                      "name": "",
+                      "panels": [
+                        {
+                          "collapsed": false,
+                          "dataView": {
+                            "__entity__": true,
+                            "__metaData__": {
+                              "name": "Maurice Blackburn - Enquiry & Matter Funnel",
+                              "rsid": "dv_REPLACE_WITH_MB_ENQUIRY_FUNNEL_DATA_VIEW_ID"
+                            },
+                            "id": "dv_REPLACE_WITH_MB_ENQUIRY_FUNNEL_DATA_VIEW_ID",
+                            "type": "ReportSuite"
+                          },
+                          "dateRange": {
+                            "__entity__": true,
+                            "__metaData__": {
+                              "definition": "tm-12m/tm",
+                              "name": "Last 12 full months"
+                            },
+                            "type": "DateRange"
+                          },
+                          "datesAreRelativeToPanel": false,
+                          "description": "",
+                          "id": "77064c2c-0f55-4c94-82cd-f2af19de2bc1",
+                          "name": "Enquiries vs Accepted Matters by First Response Time (last 12 full months)",
+                          "position": {
+                            "autoSize": true,
+                            "width": 100,
+                            "x": 0,
+                            "y": 0
+                          },
+                          "reportSuite": {
+                            "__entity__": true,
+                            "__metaData__": {
+                              "name": "Maurice Blackburn - Enquiry & Matter Funnel",
+                              "rsid": "dv_REPLACE_WITH_MB_ENQUIRY_FUNNEL_DATA_VIEW_ID"
+                            },
+                            "id": "dv_REPLACE_WITH_MB_ENQUIRY_FUNNEL_DATA_VIEW_ID",
+                            "type": "ReportSuite"
+                          },
+                          "segmentGroups": [],
+                          "subPanels": [
+                            {
+                              "collapsed": false,
+                              "description": "",
+                              "id": "ec3fbf4d-c20e-4164-a8f9-18d8f6cdb2f8",
+                              "isQuickInsightsSubPanel": false,
+                              "linkedSourceId": "03e0d681-5524-44f1-8fab-6f3e164f1513",
+                              "position": {
+                                "autoSize": true,
+                                "width": 100,
+                                "x": 0,
+                                "y": 0
+                              },
+                              "reportlet": {
+                                "disabledLegends": [],
+                                "dualYAxis": true,
+                                "hasLimit": false,
+                                "hideTitle": false,
+                                "intelligentCaptions": {
+                                  "captions": [],
+                                  "hasLoaded": false,
+                                  "hiddenCaptions": [],
+                                  "isExpanded": false
+                                },
+                                "isConfigVisible": true,
+                                "legendMappings": {
+                                  "entries": []
+                                },
+                                "legendVisible": true,
+                                "lockType": "positions",
+                                "normalized": false,
+                                "numItems": 3,
+                                "showAnnotations": true,
+                                "showControls": true,
+                                "showVizSelectorOnSubPanel": false,
+                                "type": "BarReportlet",
+                                "usePercentage": false,
+                                "useRowBasedPercentages": false
+                              },
+                              "type": "genericSubPanel",
+                              "visible": true,
+                              "visualizationIndex": 1
+                            },
+                            {
+                              "collapsed": false,
+                              "description": "",
+                              "id": "03e0d681-5524-44f1-8fab-6f3e164f1513",
+                              "isQuickInsightsSubPanel": false,
+                              "linkedSourceId": "",
+                              "position": {
+                                "autoSize": true,
+                                "width": 100,
+                                "x": 0,
+                                "y": 0
+                              },
+                              "reportlet": {
+                                "columnTree": {
+                                  "_computedValues": [],
+                                  "id": "ae9ca08b-2d7c-4048-bca0-7386cc099a1e",
+                                  "name": "",
+                                  "nodes": [
+                                    {
+                                      "_computedValues": [],
+                                      "component": {
+                                        "__entity__": true,
+                                        "__metaData__": {
+                                          "name": "Completed Enquiries"
+                                        },
+                                        "id": "metrics/REPLACE_completed_enquiries",
+                                        "type": "Metric"
+                                      },
+                                      "id": "ed52a241-35b0-4a54-b6a8-0bdf0023b682",
+                                      "name": "Completed Enquiries",
+                                      "nodes": [],
+                                      "visible": true
+                                    },
+                                    {
+                                      "_computedValues": [],
+                                      "component": {
+                                        "__entity__": true,
+                                        "__metaData__": {
+                                          "name": "Accepted Matters"
+                                        },
+                                        "id": "metrics/REPLACE_accepted_matters",
+                                        "type": "Metric"
+                                      },
+                                      "id": "601e5b45-7851-4608-8d65-0372e90794df",
+                                      "name": "Accepted Matters",
+                                      "nodes": [],
+                                      "visible": true
+                                    }
+                                  ],
+                                  "visible": true
+                                },
+                                "freeformTable": {
+                                  "breakdowns": [],
+                                  "dimensionSettings": [],
+                                  "pagination": {
+                                    "currentPage": 0,
+                                    "viewBy": 50
+                                  },
+                                  "settings": {
+                                    "breakdownByPosition": false,
+                                    "rowBasedPercentages": false,
+                                    "totalsType": "allVisits"
+                                  },
+                                  "sort": {
+                                    "asc": true,
+                                    "columnId": "",
+                                    "labelColumn": true
+                                  },
+                                  "staticRows": [
+                                    {
+                                      "component": {
+                                        "__entity__": true,
+                                        "__metaData__": {
+                                          "name": "Responded within 1 hour"
+                                        },
+                                        "id": "s_REPLACE_responded_within_1_hour",
+                                        "type": "Segment"
+                                      },
+                                      "dataSettings": {
+                                        "advancedItemLimit": 5,
+                                        "advancedItemSearch": {
+                                          "alwaysExcludedItems": [],
+                                          "operator": "AND",
+                                          "rules": []
+                                        }
+                                      },
+                                      "id": "6b77730f-65bd-4acb-b57a-6a1dfaf8cda9"
+                                    },
+                                    {
+                                      "component": {
+                                        "__entity__": true,
+                                        "__metaData__": {
+                                          "name": "Responded in 1 to 24 hours"
+                                        },
+                                        "id": "s_REPLACE_responded_in_1_to_24_hours",
+                                        "type": "Segment"
+                                      },
+                                      "dataSettings": {
+                                        "advancedItemLimit": 5,
+                                        "advancedItemSearch": {
+                                          "alwaysExcludedItems": [],
+                                          "operator": "AND",
+                                          "rules": []
+                                        }
+                                      },
+                                      "id": "32d03fdd-a123-4501-90f5-380e12b2a414"
+                                    },
+                                    {
+                                      "component": {
+                                        "__entity__": true,
+                                        "__metaData__": {
+                                          "name": "Responded after 24 hours"
+                                        },
+                                        "id": "s_REPLACE_responded_after_24_hours",
+                                        "type": "Segment"
+                                      },
+                                      "dataSettings": {
+                                        "advancedItemLimit": 5,
+                                        "advancedItemSearch": {
+                                          "alwaysExcludedItems": [],
+                                          "operator": "AND",
+                                          "rules": []
+                                        }
+                                      },
+                                      "id": "563e9bed-4510-4358-acc6-d8f2c74c7ccf"
+                                    }
+                                  ],
+                                  "statistics": {
+                                    "functions": [],
+                                    "ignoreZeros": true
+                                  }
+                                },
+                                "hideTitle": false,
+                                "isConfigVisible": true,
+                                "isReadOnly": false,
+                                "showAnnotations": true,
+                                "showControls": true,
+                                "type": "FreeformReportlet"
+                              },
+                              "type": "genericSubPanel",
+                              "visible": true,
+                              "visualizationIndex": 2
+                            }
+                          ],
+                          "type": "panel"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                "description": "Completed Enquiries and Accepted Matters for enquiries answered within 1 hour, in 1 to 24 hours and after 24 hours",
+                "name": "Enquiries vs Accepted Matters by First Response Time — Maurice Blackburn",
+                "rsid": "dv_REPLACE_WITH_MB_ENQUIRY_FUNNEL_DATA_VIEW_ID",
+                "type": "project"
+              },
+              "type": "open_in_cja_workspace"
+            },
+            "component": "CjaVisualization",
+            "id": "root",
+            "spec": {
+              "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+              "config": {
+                "legend": {
+                  "orient": "top"
+                }
+              },
+              "data": {
+                "values": [
+                  {
+                    "measure": "Share of completed enquiries",
+                    "bucket": "Within 1 hour",
+                    "pct": 29.0,
+                    "start": 0,
+                    "end": 29.0,
+                    "mid": 14.5,
+                    "label": "29.0%"
+                  },
+                  {
+                    "measure": "Share of completed enquiries",
+                    "bucket": "1 to 24 hours",
+                    "pct": 46.0,
+                    "start": 29.0,
+                    "end": 75.0,
+                    "mid": 52.0,
+                    "label": "46.0%"
+                  },
+                  {
+                    "measure": "Share of completed enquiries",
+                    "bucket": "Over 24 hours",
+                    "pct": 25.0,
+                    "start": 75.0,
+                    "end": 100.0,
+                    "mid": 87.5,
+                    "label": "25.0%"
+                  },
+                  {
+                    "measure": "Share of accepted matters",
+                    "bucket": "Within 1 hour",
+                    "pct": 41.0,
+                    "start": 0,
+                    "end": 41.0,
+                    "mid": 20.5,
+                    "label": "41.0%"
+                  },
+                  {
+                    "measure": "Share of accepted matters",
+                    "bucket": "1 to 24 hours",
+                    "pct": 40.0,
+                    "start": 41.0,
+                    "end": 81.0,
+                    "mid": 61.0,
+                    "label": "40.0%"
+                  },
+                  {
+                    "measure": "Share of accepted matters",
+                    "bucket": "Over 24 hours",
+                    "pct": 19.0,
+                    "start": 81.0,
+                    "end": 100.0,
+                    "mid": 90.5,
+                    "label": "19.0%"
+                  }
+                ]
+              },
+              "height": 140,
+              "encoding": {
+                "y": {
+                  "field": "measure",
+                  "type": "nominal",
+                  "title": null,
+                  "sort": [
+                    "Share of completed enquiries",
+                    "Share of accepted matters"
+                  ],
+                  "axis": {
+                    "labelLimit": 220
+                  }
+                }
+              },
+              "layer": [
+                {
+                  "mark": {
+                    "type": "bar"
+                  },
+                  "encoding": {
+                    "x": {
+                      "field": "start",
+                      "type": "quantitative",
+                      "title": "% of total",
+                      "scale": {
+                        "domain": [
+                          0,
+                          100
+                        ]
+                      }
+                    },
+                    "x2": {
+                      "field": "end"
+                    },
+                    "color": {
+                      "field": "bucket",
+                      "type": "nominal",
+                      "scale": {
+                        "domain": [
+                          "Within 1 hour",
+                          "1 to 24 hours",
+                          "Over 24 hours"
+                        ],
+                        "range": [
+                          "#1b3a8a",
+                          "#4c6ef5",
+                          "#e8590c"
+                        ]
+                      },
+                      "title": "Time to first human response"
+                    },
+                    "tooltip": [
+                      {
+                        "field": "measure",
+                        "title": "Measure"
+                      },
+                      {
+                        "field": "bucket",
+                        "title": "Time to first human response"
+                      },
+                      {
+                        "field": "label",
+                        "title": "Share"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "mark": {
+                    "type": "text",
+                    "color": "white",
+                    "fontWeight": "bold"
+                  },
+                  "encoding": {
+                    "x": {
+                      "field": "mid",
+                      "type": "quantitative",
+                      "scale": {
+                        "domain": [
+                          0,
+                          100
+                        ]
+                      }
+                    },
+                    "text": {
+                      "field": "label",
+                      "type": "nominal"
+                    }
+                  }
+                }
+              ]
+            },
+            "title": "Completed Enquiries vs Accepted Matters by Time to First Response"
+          }
+        ],
+        "data_model": {
+          "projectBody": {
+            "definition": {
+              "aiAssisted": 0,
+              "countRepeatInstances": true,
+              "creationSource": "analyze-in-cja",
+              "currentWorkspaceIndex": 0,
+              "showAnnotations": true,
+              "version": "106",
+              "viewDensity": "expanded",
+              "workspaces": [
+                {
+                  "id": "b4ff00ae-3f13-47de-a274-ea181e34b3f1",
+                  "name": "",
+                  "panels": [
+                    {
+                      "collapsed": false,
+                      "dataView": {
+                        "__entity__": true,
+                        "__metaData__": {
+                          "name": "Maurice Blackburn - Enquiry & Matter Funnel",
+                          "rsid": "dv_REPLACE_WITH_MB_ENQUIRY_FUNNEL_DATA_VIEW_ID"
+                        },
+                        "id": "dv_REPLACE_WITH_MB_ENQUIRY_FUNNEL_DATA_VIEW_ID",
+                        "type": "ReportSuite"
+                      },
+                      "dateRange": {
+                        "__entity__": true,
+                        "__metaData__": {
+                          "definition": "tm-12m/tm",
+                          "name": "Last 12 full months"
+                        },
+                        "type": "DateRange"
+                      },
+                      "datesAreRelativeToPanel": false,
+                      "description": "",
+                      "id": "77064c2c-0f55-4c94-82cd-f2af19de2bc1",
+                      "name": "Enquiries vs Accepted Matters by First Response Time (last 12 full months)",
+                      "position": {
+                        "autoSize": true,
+                        "width": 100,
+                        "x": 0,
+                        "y": 0
+                      },
+                      "reportSuite": {
+                        "__entity__": true,
+                        "__metaData__": {
+                          "name": "Maurice Blackburn - Enquiry & Matter Funnel",
+                          "rsid": "dv_REPLACE_WITH_MB_ENQUIRY_FUNNEL_DATA_VIEW_ID"
+                        },
+                        "id": "dv_REPLACE_WITH_MB_ENQUIRY_FUNNEL_DATA_VIEW_ID",
+                        "type": "ReportSuite"
+                      },
+                      "segmentGroups": [],
+                      "subPanels": [
+                        {
+                          "collapsed": false,
+                          "description": "",
+                          "id": "ec3fbf4d-c20e-4164-a8f9-18d8f6cdb2f8",
+                          "isQuickInsightsSubPanel": false,
+                          "linkedSourceId": "03e0d681-5524-44f1-8fab-6f3e164f1513",
+                          "position": {
+                            "autoSize": true,
+                            "width": 100,
+                            "x": 0,
+                            "y": 0
+                          },
+                          "reportlet": {
+                            "disabledLegends": [],
+                            "dualYAxis": true,
+                            "hasLimit": false,
+                            "hideTitle": false,
+                            "intelligentCaptions": {
+                              "captions": [],
+                              "hasLoaded": false,
+                              "hiddenCaptions": [],
+                              "isExpanded": false
+                            },
+                            "isConfigVisible": true,
+                            "legendMappings": {
+                              "entries": []
+                            },
+                            "legendVisible": true,
+                            "lockType": "positions",
+                            "normalized": false,
+                            "numItems": 3,
+                            "showAnnotations": true,
+                            "showControls": true,
+                            "showVizSelectorOnSubPanel": false,
+                            "type": "BarReportlet",
+                            "usePercentage": false,
+                            "useRowBasedPercentages": false
+                          },
+                          "type": "genericSubPanel",
+                          "visible": true,
+                          "visualizationIndex": 1
+                        },
+                        {
+                          "collapsed": false,
+                          "description": "",
+                          "id": "03e0d681-5524-44f1-8fab-6f3e164f1513",
+                          "isQuickInsightsSubPanel": false,
+                          "linkedSourceId": "",
+                          "position": {
+                            "autoSize": true,
+                            "width": 100,
+                            "x": 0,
+                            "y": 0
+                          },
+                          "reportlet": {
+                            "columnTree": {
+                              "_computedValues": [],
+                              "id": "ae9ca08b-2d7c-4048-bca0-7386cc099a1e",
+                              "name": "",
+                              "nodes": [
+                                {
+                                  "_computedValues": [],
+                                  "component": {
+                                    "__entity__": true,
+                                    "__metaData__": {
+                                      "name": "Completed Enquiries"
+                                    },
+                                    "id": "metrics/REPLACE_completed_enquiries",
+                                    "type": "Metric"
+                                  },
+                                  "id": "ed52a241-35b0-4a54-b6a8-0bdf0023b682",
+                                  "name": "Completed Enquiries",
+                                  "nodes": [],
+                                  "visible": true
+                                },
+                                {
+                                  "_computedValues": [],
+                                  "component": {
+                                    "__entity__": true,
+                                    "__metaData__": {
+                                      "name": "Accepted Matters"
+                                    },
+                                    "id": "metrics/REPLACE_accepted_matters",
+                                    "type": "Metric"
+                                  },
+                                  "id": "601e5b45-7851-4608-8d65-0372e90794df",
+                                  "name": "Accepted Matters",
+                                  "nodes": [],
+                                  "visible": true
+                                }
+                              ],
+                              "visible": true
+                            },
+                            "freeformTable": {
+                              "breakdowns": [],
+                              "dimensionSettings": [],
+                              "pagination": {
+                                "currentPage": 0,
+                                "viewBy": 50
+                              },
+                              "settings": {
+                                "breakdownByPosition": false,
+                                "rowBasedPercentages": false,
+                                "totalsType": "allVisits"
+                              },
+                              "sort": {
+                                "asc": true,
+                                "columnId": "",
+                                "labelColumn": true
+                              },
+                              "staticRows": [
+                                {
+                                  "component": {
+                                    "__entity__": true,
+                                    "__metaData__": {
+                                      "name": "Responded within 1 hour"
+                                    },
+                                    "id": "s_REPLACE_responded_within_1_hour",
+                                    "type": "Segment"
+                                  },
+                                  "dataSettings": {
+                                    "advancedItemLimit": 5,
+                                    "advancedItemSearch": {
+                                      "alwaysExcludedItems": [],
+                                      "operator": "AND",
+                                      "rules": []
+                                    }
+                                  },
+                                  "id": "6b77730f-65bd-4acb-b57a-6a1dfaf8cda9"
+                                },
+                                {
+                                  "component": {
+                                    "__entity__": true,
+                                    "__metaData__": {
+                                      "name": "Responded in 1 to 24 hours"
+                                    },
+                                    "id": "s_REPLACE_responded_in_1_to_24_hours",
+                                    "type": "Segment"
+                                  },
+                                  "dataSettings": {
+                                    "advancedItemLimit": 5,
+                                    "advancedItemSearch": {
+                                      "alwaysExcludedItems": [],
+                                      "operator": "AND",
+                                      "rules": []
+                                    }
+                                  },
+                                  "id": "32d03fdd-a123-4501-90f5-380e12b2a414"
+                                },
+                                {
+                                  "component": {
+                                    "__entity__": true,
+                                    "__metaData__": {
+                                      "name": "Responded after 24 hours"
+                                    },
+                                    "id": "s_REPLACE_responded_after_24_hours",
+                                    "type": "Segment"
+                                  },
+                                  "dataSettings": {
+                                    "advancedItemLimit": 5,
+                                    "advancedItemSearch": {
+                                      "alwaysExcludedItems": [],
+                                      "operator": "AND",
+                                      "rules": []
+                                    }
+                                  },
+                                  "id": "563e9bed-4510-4358-acc6-d8f2c74c7ccf"
+                                }
+                              ],
+                              "statistics": {
+                                "functions": [],
+                                "ignoreZeros": true
+                              }
+                            },
+                            "hideTitle": false,
+                            "isConfigVisible": true,
+                            "isReadOnly": false,
+                            "showAnnotations": true,
+                            "showControls": true,
+                            "type": "FreeformReportlet"
+                          },
+                          "type": "genericSubPanel",
+                          "visible": true,
+                          "visualizationIndex": 2
+                        }
+                      ],
+                      "type": "panel"
+                    }
+                  ]
+                }
+              ]
+            },
+            "description": "Completed Enquiries and Accepted Matters for enquiries answered within 1 hour, in 1 to 24 hours and after 24 hours",
+            "dataId": "dv_REPLACE_WITH_MB_ENQUIRY_FUNNEL_DATA_VIEW_ID",
+            "rsid": "dv_REPLACE_WITH_MB_ENQUIRY_FUNNEL_DATA_VIEW_ID",
+            "type": "project",
+            "name": "Enquiries vs Accepted Matters by First Response Time — Maurice Blackburn"
+          }
+        }
+      }
+    },
+    {
+      "visualization_id": 5,
+      "title": "Enquirers Still Engaged Over 7 Days by Time to First Response",
+      "alt": "Enquirers Still Engaged Over 7 Days by Time to First Response",
+      "surface": {
+        "catalog_id": "{{component_catalog_url}}",
+        "components": [
+          {
+            "component": "CjaVisualization",
+            "id": "root",
+            "spec": {
+              "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+              "config": {
+                "legend": {
+                  "orient": "top"
+                }
+              },
+              "data": {
+                "values": [
+                  {
+                    "bucket": "Within 1 hour",
+                    "day": 0,
+                    "retained": 100
+                  },
+                  {
+                    "bucket": "Within 1 hour",
+                    "day": 1,
+                    "retained": 91
+                  },
+                  {
+                    "bucket": "Within 1 hour",
+                    "day": 2,
+                    "retained": 85
+                  },
+                  {
+                    "bucket": "Within 1 hour",
+                    "day": 3,
+                    "retained": 80
+                  },
+                  {
+                    "bucket": "Within 1 hour",
+                    "day": 5,
+                    "retained": 75
+                  },
+                  {
+                    "bucket": "Within 1 hour",
+                    "day": 7,
+                    "retained": 72
+                  },
+                  {
+                    "bucket": "1 to 24 hours",
+                    "day": 0,
+                    "retained": 100
+                  },
+                  {
+                    "bucket": "1 to 24 hours",
+                    "day": 1,
+                    "retained": 82
+                  },
+                  {
+                    "bucket": "1 to 24 hours",
+                    "day": 2,
+                    "retained": 72
+                  },
+                  {
+                    "bucket": "1 to 24 hours",
+                    "day": 3,
+                    "retained": 64
+                  },
+                  {
+                    "bucket": "1 to 24 hours",
+                    "day": 5,
+                    "retained": 57
+                  },
+                  {
+                    "bucket": "1 to 24 hours",
+                    "day": 7,
+                    "retained": 52
+                  },
+                  {
+                    "bucket": "Over 24 hours",
+                    "day": 0,
+                    "retained": 100
+                  },
+                  {
+                    "bucket": "Over 24 hours",
+                    "day": 1,
+                    "retained": 68
+                  },
+                  {
+                    "bucket": "Over 24 hours",
+                    "day": 2,
+                    "retained": 53
+                  },
+                  {
+                    "bucket": "Over 24 hours",
+                    "day": 3,
+                    "retained": 43
+                  },
+                  {
+                    "bucket": "Over 24 hours",
+                    "day": 5,
+                    "retained": 36
+                  },
+                  {
+                    "bucket": "Over 24 hours",
+                    "day": 7,
+                    "retained": 31
+                  }
+                ]
+              },
+              "height": 300,
+              "encoding": {
+                "x": {
+                  "field": "day",
+                  "type": "quantitative",
+                  "title": "Days since enquiry started",
+                  "scale": {
+                    "domain": [
+                      0,
+                      8
+                    ]
+                  },
+                  "axis": {
+                    "values": [
+                      0,
+                      1,
+                      2,
+                      3,
+                      5,
+                      7
+                    ]
+                  }
+                },
+                "y": {
+                  "field": "retained",
+                  "type": "quantitative",
+                  "title": "Enquirers still engaged (%)",
+                  "scale": {
+                    "domain": [
+                      0,
+                      100
+                    ]
+                  }
+                },
+                "color": {
+                  "field": "bucket",
+                  "type": "nominal",
+                  "scale": {
+                    "domain": [
+                      "Within 1 hour",
+                      "1 to 24 hours",
+                      "Over 24 hours"
+                    ],
+                    "range": [
+                      "#1b3a8a",
+                      "#4c6ef5",
+                      "#e8590c"
+                    ]
+                  },
+                  "title": "Time to first human response"
+                }
+              },
+              "layer": [
+                {
+                  "mark": {
+                    "type": "line",
+                    "point": {
+                      "filled": true,
+                      "size": 50
+                    },
+                    "strokeWidth": 3
+                  },
+                  "encoding": {
+                    "tooltip": [
+                      {
+                        "field": "bucket",
+                        "title": "Time to first human response"
+                      },
+                      {
+                        "field": "day",
+                        "title": "Day"
+                      },
+                      {
+                        "field": "retained",
+                        "title": "Still active (%)",
+                        "format": ".1f"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "transform": [
+                    {
+                      "filter": "datum.day == 7"
+                    }
+                  ],
+                  "mark": {
+                    "type": "text",
+                    "align": "left",
+                    "dx": 10,
+                    "fontWeight": "bold"
+                  },
+                  "encoding": {
+                    "text": {
+                      "field": "retained",
+                      "type": "quantitative",
+                      "format": ".0f"
+                    }
+                  }
+                }
+              ]
+            },
+            "title": "Enquirers Still Engaged Over 7 Days by Time to First Response"
+          }
+        ]
+      }
+    },
+    {
+      "visualization_id": 6,
+      "title": "Slow First Responses (Over 24 Hours) by Segment",
+      "alt": "Slow First Responses (Over 24 Hours) by Segment",
+      "surface": {
+        "catalog_id": "{{component_catalog_url}}",
+        "components": [
+          {
+            "component": "CjaVisualization",
+            "id": "root",
+            "spec": {
+              "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+              "config": {
+                "legend": {
+                  "orient": "top"
+                }
+              },
+              "data": {
+                "values": [
+                  {
+                    "segment": "Mobile enquiries",
+                    "enquiries": 3100,
+                    "grp": "Other segment",
+                    "label": "3,100 (52% of slow responses)"
+                  },
+                  {
+                    "segment": "After-hours enquiries (6pm–8am)",
+                    "enquiries": 2700,
+                    "grp": "Other segment",
+                    "label": "2,700 (45% of slow responses)"
+                  },
+                  {
+                    "segment": "Callback requested",
+                    "enquiries": 1900,
+                    "grp": "Priority segment",
+                    "label": "1,900 (32% of slow responses)"
+                  },
+                  {
+                    "segment": "Workplace injury",
+                    "enquiries": 1500,
+                    "grp": "Priority segment",
+                    "label": "1,500 (25% of slow responses)"
+                  },
+                  {
+                    "segment": "Road accident",
+                    "enquiries": 1100,
+                    "grp": "Priority segment",
+                    "label": "1,100 (18% of slow responses)"
+                  },
+                  {
+                    "segment": "Medical negligence",
+                    "enquiries": 1050,
+                    "grp": "Other segment",
+                    "label": "1,050 (18% of slow responses)"
+                  }
+                ]
+              },
+              "height": 280,
+              "encoding": {
+                "y": {
+                  "field": "segment",
+                  "type": "nominal",
+                  "sort": [
+                    "Mobile enquiries",
+                    "After-hours enquiries (6pm–8am)",
+                    "Callback requested",
+                    "Workplace injury",
+                    "Road accident",
+                    "Medical negligence"
+                  ],
+                  "title": null,
+                  "axis": {
+                    "labelLimit": 240
+                  }
+                },
+                "x": {
+                  "field": "enquiries",
+                  "type": "quantitative",
+                  "title": "Enquiries waiting over 24 hours for a first response (segments overlap)",
+                  "axis": {
+                    "format": "~s"
+                  },
+                  "scale": {
+                    "domain": [
+                      0,
+                      5200
+                    ]
+                  }
+                }
+              },
+              "layer": [
+                {
+                  "mark": {
+                    "type": "bar",
+                    "opacity": 0.9
+                  },
+                  "encoding": {
+                    "color": {
+                      "field": "grp",
+                      "type": "nominal",
+                      "title": "Segment type",
+                      "scale": {
+                        "domain": [
+                          "Priority segment",
+                          "Other segment"
+                        ],
+                        "range": [
+                          "#e8590c",
+                          "#adb5bd"
+                        ]
+                      }
+                    },
+                    "tooltip": [
+                      {
+                        "field": "segment",
+                        "title": "Segment"
+                      },
+                      {
+                        "field": "enquiries",
+                        "title": "Enquiries with first response over 24 hours",
+                        "format": ","
+                      }
+                    ]
+                  }
+                },
+                {
+                  "mark": {
+                    "type": "text",
+                    "align": "left",
+                    "dx": 6
+                  },
+                  "encoding": {
+                    "text": {
+                      "field": "label",
+                      "type": "nominal"
+                    }
+                  }
+                }
+              ]
+            },
+            "title": "Slow First Responses by Segment"
+          }
+        ]
+      }
+    },
+    {
+      "visualization_id": 7,
+      "title": "Likelihood an Incomplete Enquiry Completes After Appropriate Follow-Up",
+      "alt": "Likelihood an Incomplete Enquiry Completes After Appropriate Follow-Up",
+      "surface": {
+        "catalog_id": "{{component_catalog_url}}",
+        "components": [
+          {
+            "component": "CjaVisualization",
+            "id": "root",
+            "spec": {
+              "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+              "config": {
+                "legend": {
+                  "orient": "top"
+                }
+              },
+              "data": {
+                "values": [
+                  {
+                    "current": "About your situation (no contact details)",
+                    "next": "Shorter mobile form",
+                    "value": 5.1
+                  },
+                  {
+                    "current": "About your situation (no contact details)",
+                    "next": "Plain-English guide",
+                    "value": 6.8
+                  },
+                  {
+                    "current": "Contact details provided",
+                    "next": "Human callback",
+                    "value": 16.8
+                  },
+                  {
+                    "current": "Contact details provided",
+                    "next": "Email reminder",
+                    "value": 9.4
+                  },
+                  {
+                    "current": "Contact details provided",
+                    "next": "SMS reminder (opted-in)",
+                    "value": 7.1
+                  },
+                  {
+                    "current": "Contact details provided",
+                    "next": "Shorter mobile form",
+                    "value": 10.2
+                  },
+                  {
+                    "current": "Contact details provided",
+                    "next": "Plain-English guide",
+                    "value": 8.6
+                  },
+                  {
+                    "current": "Contact details provided",
+                    "next": "Local office contact",
+                    "value": 5.3
+                  },
+                  {
+                    "current": "Incident details completed",
+                    "next": "Human callback",
+                    "value": 14.9
+                  },
+                  {
+                    "current": "Incident details completed",
+                    "next": "Email reminder",
+                    "value": 11.2
+                  },
+                  {
+                    "current": "Incident details completed",
+                    "next": "SMS reminder (opted-in)",
+                    "value": 8.3
+                  },
+                  {
+                    "current": "Incident details completed",
+                    "next": "Shorter mobile form",
+                    "value": 8.8
+                  },
+                  {
+                    "current": "Incident details completed",
+                    "next": "Plain-English guide",
+                    "value": 6.2
+                  },
+                  {
+                    "current": "Incident details completed",
+                    "next": "Local office contact",
+                    "value": 4.8
+                  },
+                  {
+                    "current": "Consent step reached",
+                    "next": "Human callback",
+                    "value": 17.9
+                  },
+                  {
+                    "current": "Consent step reached",
+                    "next": "Email reminder",
+                    "value": 12.6
+                  },
+                  {
+                    "current": "Consent step reached",
+                    "next": "SMS reminder (opted-in)",
+                    "value": 9.4
+                  },
+                  {
+                    "current": "Consent step reached",
+                    "next": "Shorter mobile form",
+                    "value": 7.2
+                  },
+                  {
+                    "current": "Consent step reached",
+                    "next": "Plain-English guide",
+                    "value": 4.1
+                  },
+                  {
+                    "current": "Consent step reached",
+                    "next": "Local office contact",
+                    "value": 5.6
+                  },
+                  {
+                    "current": "Callback requested, not reached",
+                    "next": "Human callback",
+                    "value": 21.3
+                  },
+                  {
+                    "current": "Callback requested, not reached",
+                    "next": "Email reminder",
+                    "value": 8.9
+                  },
+                  {
+                    "current": "Callback requested, not reached",
+                    "next": "SMS reminder (opted-in)",
+                    "value": 10.6
+                  },
+                  {
+                    "current": "Callback requested, not reached",
+                    "next": "Shorter mobile form",
+                    "value": 3.1
+                  },
+                  {
+                    "current": "Callback requested, not reached",
+                    "next": "Plain-English guide",
+                    "value": 2.8
+                  },
+                  {
+                    "current": "Callback requested, not reached",
+                    "next": "Local office contact",
+                    "value": 6.2
+                  }
+                ]
+              },
+              "height": 300,
+              "encoding": {
+                "x": {
+                  "field": "next",
+                  "type": "nominal",
+                  "sort": [
+                    "Human callback",
+                    "Email reminder",
+                    "SMS reminder (opted-in)",
+                    "Shorter mobile form",
+                    "Plain-English guide",
+                    "Local office contact"
+                  ],
+                  "title": "Follow-up approach (only where permitted)",
+                  "axis": {
+                    "labelAngle": 0,
+                    "orient": "top",
+                    "labelLimit": 110
+                  }
+                },
+                "y": {
+                  "field": "current",
+                  "type": "nominal",
+                  "sort": [
+                    "About your situation (no contact details)",
+                    "Contact details provided",
+                    "Incident details completed",
+                    "Consent step reached",
+                    "Callback requested, not reached"
+                  ],
+                  "title": "Furthest point reached",
+                  "axis": {
+                    "labelLimit": 260
+                  }
+                }
+              },
+              "layer": [
+                {
+                  "mark": {
+                    "type": "rect"
+                  },
+                  "encoding": {
+                    "color": {
+                      "field": "value",
+                      "type": "quantitative",
+                      "title": "Likelihood of completing (%)",
+                      "scale": {
+                        "scheme": "oranges"
+                      }
+                    },
+                    "tooltip": [
+                      {
+                        "field": "current",
+                        "title": "Furthest point reached"
+                      },
+                      {
+                        "field": "next",
+                        "title": "Follow-up approach"
+                      },
+                      {
+                        "field": "value",
+                        "title": "Likelihood of completing (%)",
+                        "format": ".1f"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "mark": {
+                    "type": "text",
+                    "fontWeight": "bold"
+                  },
+                  "encoding": {
+                    "text": {
+                      "field": "value",
+                      "type": "quantitative",
+                      "format": ".1f"
+                    },
+                    "color": {
+                      "condition": {
+                        "test": "datum.value > 10",
+                        "value": "white"
+                      },
+                      "value": "#222222"
+                    }
+                  }
+                }
+              ]
+            },
+            "title": "Likelihood an Incomplete Enquiry Completes After Appropriate Follow-Up"
+          }
+        ]
+      }
+    },
+    {
+      "visualization_id": 8,
+      "title": "From Incomplete Enquiries to a Permitted Follow-Up Audience",
+      "alt": "From Incomplete Enquiries to a Permitted Follow-Up Audience",
+      "surface": {
+        "catalog_id": "{{component_catalog_url}}",
+        "components": [
+          {
+            "component": "CjaVisualization",
+            "id": "root",
+            "spec": {
+              "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+              "config": {
+                "legend": {
+                  "orient": "top"
+                }
+              },
+              "data": {
+                "values": [
+                  {
+                    "stage": "Incomplete enquiry starts",
+                    "people": 24000,
+                    "label": "24,000 (100%)",
+                    "hl": "Funnel"
+                  },
+                  {
+                    "stage": "Contact details provided",
+                    "people": 16800,
+                    "label": "16,800 (70%)",
+                    "hl": "Funnel"
+                  },
+                  {
+                    "stage": "Follow-up permission given",
+                    "people": 8700,
+                    "label": "8,700 (36%)",
+                    "hl": "Funnel"
+                  },
+                  {
+                    "stage": "After exclusions = permitted follow-up audience",
+                    "people": 7200,
+                    "label": "7,200 (30%)",
+                    "hl": "Priority"
+                  }
+                ]
+              },
+              "height": 240,
+              "encoding": {
+                "y": {
+                  "field": "stage",
+                  "type": "nominal",
+                  "sort": [
+                    "Incomplete enquiry starts",
+                    "Contact details provided",
+                    "Follow-up permission given",
+                    "After exclusions = permitted follow-up audience"
+                  ],
+                  "title": null,
+                  "axis": {
+                    "labelLimit": 260
+                  }
+                },
+                "x": {
+                  "field": "people",
+                  "type": "quantitative",
+                  "title": "Enquiry starts",
+                  "axis": {
+                    "format": "~s"
+                  },
+                  "scale": {
+                    "domain": [
+                      0,
+                      34000
+                    ]
+                  }
+                }
+              },
+              "layer": [
+                {
+                  "mark": {
+                    "type": "bar",
+                    "opacity": 0.9
+                  },
+                  "encoding": {
+                    "color": {
+                      "field": "hl",
+                      "type": "nominal",
+                      "legend": null,
+                      "scale": {
+                        "domain": [
+                          "Funnel",
+                          "Priority"
+                        ],
+                        "range": [
+                          "#4c6ef5",
+                          "#e8590c"
+                        ]
+                      }
+                    },
+                    "tooltip": [
+                      {
+                        "field": "stage",
+                        "title": "Stage"
+                      },
+                      {
+                        "field": "people",
+                        "title": "Enquiry starts",
+                        "format": ","
+                      }
+                    ]
+                  }
+                },
+                {
+                  "mark": {
+                    "type": "text",
+                    "align": "left",
+                    "dx": 6
+                  },
+                  "encoding": {
+                    "text": {
+                      "field": "label",
+                      "type": "nominal"
+                    }
+                  }
+                }
+              ]
+            },
+            "title": "From Incomplete Enquiries to a Permitted Follow-Up Audience"
+          }
+        ]
+      }
+    },
+    {
+      "visualization_id": 9,
+      "title": "Potential Additional Accepted Matters by Journey (Illustrative)",
+      "alt": "Potential Additional Accepted Matters by Journey (Illustrative)",
+      "surface": {
+        "catalog_id": "{{component_catalog_url}}",
+        "components": [
+          {
+            "component": "CjaVisualization",
+            "id": "root",
+            "spec": {
+              "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+              "config": {
+                "legend": {
+                  "orient": "top"
+                }
+              },
+              "data": {
+                "values": [
+                  {
+                    "segment": "Workplace injury",
+                    "audience": 2070,
+                    "new_enquiries": 3950,
+                    "new_matters": 790,
+                    "grp": "Priority journey",
+                    "label": "790 (33%)"
+                  },
+                  {
+                    "segment": "Road accident",
+                    "audience": 1470,
+                    "new_enquiries": 2650,
+                    "new_matters": 530,
+                    "grp": "Priority journey",
+                    "label": "530 (22%)"
+                  },
+                  {
+                    "segment": "Class action registrations",
+                    "audience": 390,
+                    "new_enquiries": 850,
+                    "new_matters": 280,
+                    "grp": "Priority journey",
+                    "label": "280 (12%)"
+                  },
+                  {
+                    "segment": "Other journeys",
+                    "audience": 3270,
+                    "new_enquiries": 4550,
+                    "new_matters": 800,
+                    "grp": "Other",
+                    "label": "800 (33%)"
+                  }
+                ]
+              },
+              "height": 240,
+              "encoding": {
+                "y": {
+                  "field": "segment",
+                  "type": "nominal",
+                  "sort": [
+                    "Workplace injury",
+                    "Road accident",
+                    "Class action registrations",
+                    "Other journeys"
+                  ],
+                  "title": null,
+                  "axis": {
+                    "labelLimit": 240
+                  }
+                },
+                "x": {
+                  "field": "new_matters",
+                  "type": "quantitative",
+                  "title": "Est. additional accepted matters per year",
+                  "scale": {
+                    "domain": [
+                      0,
+                      1100
+                    ]
+                  }
+                }
+              },
+              "layer": [
+                {
+                  "mark": {
+                    "type": "bar",
+                    "opacity": 0.9
+                  },
+                  "encoding": {
+                    "color": {
+                      "field": "grp",
+                      "type": "nominal",
+                      "title": "Journey type",
+                      "scale": {
+                        "domain": [
+                          "Priority journey",
+                          "Other"
+                        ],
+                        "range": [
+                          "#e8590c",
+                          "#adb5bd"
+                        ]
+                      }
+                    },
+                    "tooltip": [
+                      {
+                        "field": "segment",
+                        "title": "Journey"
+                      },
+                      {
+                        "field": "audience",
+                        "title": "Permitted follow-up audience",
+                        "format": ","
+                      },
+                      {
+                        "field": "new_enquiries",
+                        "title": "Est. additional enquiries",
+                        "format": ","
+                      },
+                      {
+                        "field": "new_matters",
+                        "title": "Est. additional accepted matters",
+                        "format": ","
+                      }
+                    ]
+                  }
+                },
+                {
+                  "mark": {
+                    "type": "text",
+                    "align": "left",
+                    "dx": 6
+                  },
+                  "encoding": {
+                    "text": {
+                      "field": "label",
+                      "type": "nominal"
+                    }
+                  }
+                }
+              ]
+            },
+            "title": "Potential Additional Accepted Matters by Journey (Illustrative)"
+          }
+        ]
+      }
+    },
+    {
+      "visualization_id": 10,
+      "title": "Opportunity Headlines: Enquiry Conversion Uplift (Illustrative)",
+      "alt": "Opportunity Headlines: Enquiry Conversion Uplift (Illustrative)",
+      "surface": {
+        "catalog_id": "{{component_catalog_url}}",
+        "components": [
+          {
+            "children": [
+              "k1",
+              "k2",
+              "k3",
+              "k4"
+            ],
+            "component": "Row",
+            "id": "root",
+            "title": "Opportunity Headlines — Enquiry Conversion Uplift (Illustrative)"
+          },
+          {
+            "component": "MetricCard",
+            "id": "k1",
+            "label": "Permitted follow-up audience",
+            "value": {
+              "args": {
+                "decimals": 0,
+                "value": 7200
+              },
+              "call": "formatNumber"
+            }
+          },
+          {
+            "component": "MetricCard",
+            "id": "k2",
+            "label": "Est. additional enquiries per year",
+            "value": {
+              "args": {
+                "decimals": 0,
+                "value": 12000
+              },
+              "call": "formatNumber"
+            }
+          },
+          {
+            "component": "MetricCard",
+            "id": "k3",
+            "label": "Est. additional accepted matters per year",
+            "value": {
+              "args": {
+                "decimals": 0,
+                "value": 2400
+              },
+              "call": "formatNumber"
+            }
+          },
+          {
+            "component": "MetricCard",
+            "id": "k4",
+            "label": "Target enquiry conversion (%)",
+            "value": {
+              "args": {
+                "decimals": 1,
+                "value": 3.0
+              },
+              "call": "formatNumber"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "visualization_id": 11,
+      "title": "Pilot Brief",
+      "alt": "Pilot Brief",
+      "surface": {
+        "catalog_id": "{{component_catalog_url}}",
+        "components": [
+          {
+            "allowsCsvExport": false,
+            "columns": [
+              {
+                "id": "element",
+                "isRowHeader": true,
+                "name": "Pilot element"
+              },
+              {
+                "id": "proposal",
+                "name": "Proposed approach"
+              }
+            ],
+            "component": "TableView",
+            "id": "root",
+            "items": {
+              "path": "/rows"
+            },
+            "title": "Pilot Brief"
+          }
+        ],
+        "data_model": {
+          "rows": [
+            {
+              "element": "Objective",
+              "proposal": "Improve enquiry completion and consultation attendance for people who want help, supporting appropriate matter acceptance and a lift in enquiry conversion from 2% to 3%. The aim is better access and service, not maximising claims regardless of merit.",
+              "id": "r0"
+            },
+            {
+              "element": "Pilot journey",
+              "proposal": "Workplace injury: the highest-volume journey (7,900 completed enquiries a year). Confirm using actual enquiry data, client needs, legal risk and intake capacity before committing.",
+              "id": "r1"
+            },
+            {
+              "element": "Priority improvements",
+              "proposal": "Mobile-first, shorter enquiry form with progressive disclosure and accessible design; optional callback pathway; plain-English eligibility, cost and process information; first human response within 1 hour during business hours.",
+              "id": "r2"
+            },
+            {
+              "element": "Follow-up audience",
+              "proposal": "Up to 7,200 incomplete enquiry starts a year where contact details and follow-up permission were given and applicable law allows, in three waves: Workplace injury, Road accident, then other journeys.",
+              "id": "r3"
+            },
+            {
+              "element": "Channels",
+              "proposal": "Human callback by authorised intake staff first, then email and opted-in SMS reminders and on-site personalisation for returning visitors. Notifications never reveal matter details.",
+              "id": "r4"
+            },
+            {
+              "element": "Suppressions and guardrails",
+              "proposal": "No permission or opt-out, existing clients, urgent deadlines or complex situations (routed to qualified staff), restricted jurisdictions. No sensitive legal or health data to advertising platforms or unapproved AI services. No pressure tactics or vulnerability-based targeting.",
+              "id": "r5"
+            },
+            {
+              "element": "Measurement",
+              "proposal": "10% randomised holdout. Track enquiry conversion, form abandonment, time to first response, consultation attendance, matter acceptance rate, cost per qualified enquiry and client satisfaction. Matter acceptance is not the sole success measure.",
+              "id": "r6"
+            },
+            {
+              "element": "Prerequisites and owners",
+              "proposal": "Legal and Compliance: copy and advertising and solicitation rules by jurisdiction. Privacy: consent, retention and data minimisation. Intake and Contact Centre: capacity and callback rota. Data: CRM, consent and CJA identifiers.",
+              "id": "r7"
+            },
+            {
+              "element": "Timing",
+              "proposal": "Crawl (0–3 months): baseline funnel, privacy review, form and content improvements. Walk (3–6 months): pilot one journey with CRM integration and approved personalisation. Run (6–12 months): scale validated journeys.",
+              "id": "r8"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "next_visualization_id": 12
+}
